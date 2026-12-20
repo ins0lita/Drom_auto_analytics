@@ -1,0 +1,485 @@
+﻿Марка,Модель,Год_выпуска,Цена_руб,Пробег_км,Двигатель,Объем_л,Мощность_лс,КПП,Привод,Город,Ссылка,Дата_сбора,Возраст_авто,Цена_тыс
+Audi,Audi Q5,2019,3950000,170000.0,Дизель,2.0,190,Робот,Полный (4WD),Москва,https://auto.drom.ru/moscow/audi/q5/285934380.html,2026-12-10 19:35,7,3950
+Infiniti,Infiniti QX80,2026,15870000,0.0,Бензин,3.5,450,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/infiniti/qx80/423453373.html,2026-12-10 19:35,0,15870
+Bmw,BMW XM,2025,20990000,,Гибрид,4.4,489,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/xm/573209440.html,2026-12-10 19:35,1,20990
+Bmw,BMW XM,2025,22670000,,Гибрид,4.4,489,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/xm/334658068.html,2026-12-10 19:35,1,22670
+Bmw,BMW X7,2022,12790000,,Гибрид,3.0,381,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x7/152109751.html,2026-12-10 19:35,4,12790
+Alpina,Alpina XB7,2023,19770000,17125.0,Бензин,4.4,621,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/alpina/xb7/773246536.html,2026-12-10 19:35,3,19770
+Ram,RAM 1500,2024,15490000,3595.0,Бензин,6.2,702,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/ram/1500/219849076.html,2026-12-10 19:35,2,15490
+Mercedes-Benz,Mercedes-Benz GLE-Class,2023,8990000,10063.0,Бензин,2.0,258,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/gle-class/456658919.html,2026-12-10 19:35,3,8990
+Ford,Ford F150,2026,18770000,0.0,Бензин,5.2,720,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/ford/f150/668547697.html,2026-12-10 19:35,0,18770
+Cadillac,Cadillac Escalade,2026,27990000,0.0,Бензин,6.2,682,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/cadillac/escalade/192160387.html,2026-12-10 19:35,0,27990
+Gmc,GMC Hummer EV,2024,17990000,,Электро,,1000,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/gmc/hummer_ev/377094280.html,2026-12-10 19:35,2,17990
+Toyota,Toyota 4Runner,2025,11470000,,Бензин,2.4,278,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/4runner/472225325.html,2026-12-10 19:35,1,11470
+Jeep,Jeep Grand Cherokee,2026,10490000,0.0,Бензин,2.0,324,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/jeep/grand_cherokee/844306941.html,2026-12-10 19:35,0,10490
+Toyota,Toyota Sequoia,2026,15990000,0.0,Гибрид,3.4,437,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/sequoia/748520515.html,2026-12-10 19:35,0,15990
+Toyota,Toyota Tacoma,2026,10970000,0.0,Гибрид,2.4,278,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/tacoma/648772748.html,2026-12-10 19:35,0,10970
+Lexus,Lexus LX700h,2025,19290000,,Гибрид,3.4,415,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/lexus/lx700h/613525461.html,2026-12-10 19:35,1,19290
+Toyota,Toyota Tacoma,2025,10570000,,Гибрид,2.4,278,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/tacoma/173302475.html,2026-12-10 19:35,1,10570
+Infiniti,Infiniti QX80,2025,14870000,,Бензин,3.5,450,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/infiniti/qx80/344298850.html,2026-12-10 19:35,1,14870
+Toyota,Toyota Sequoia,2025,14290000,,Гибрид,3.4,437,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/sequoia/340102557.html,2026-12-10 19:35,1,14290
+Cadillac,Cadillac Escalade,2026,27990000,0.0,Бензин,6.2,682,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/cadillac/escalade/220415073.html,2026-12-10 19:35,0,27990
+Nissan,Nissan Patrol,2025,13970000,,Бензин,3.5,425,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/nissan/patrol/562945640.html,2026-12-10 19:35,1,13970
+Land,Land Rover Range Rover,2024,22490000,,Бензин,4.4,530,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/land_rover/range_rover/510975150.html,2026-12-10 19:35,2,22490
+Jeep,Jeep Grand Cherokee,2026,9990000,0.0,Бензин,2.0,324,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/jeep/grand_cherokee/481915100.html,2026-12-10 19:35,0,9990
+Bmw,BMW X7,2022,9490000,85054.0,Гибрид,3.0,381,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x7/628763779.html,2026-12-10 19:35,4,9490
+Audi,Audi Q5,2009,1800000,168000.0,Дизель,3.0,240,Робот,Полный (4WD),Москва,https://auto.drom.ru/moscow/audi/q5/269368073.html,2026-12-10 19:35,17,1800
+Volkswagen,Volkswagen Tharu XR,2026,1988500,0.0,Бензин,1.5,110,АКПП,Передний,Москва,https://auto.drom.ru/moscow/volkswagen/tharu_xr/523916174.html,2026-12-10 19:35,0,1988
+Volkswagen,Volkswagen Tharu XR,2026,1988500,0.0,Бензин,1.5,110,АКПП,Передний,Москва,https://auto.drom.ru/moscow/volkswagen/tharu_xr/117523994.html,2026-12-10 19:35,0,1988
+Bmw,BMW 7-Series,2016,2700000,174000.0,Бензин,4.4,449,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/7-series/768957607.html,2026-12-10 19:35,10,2700
+Bmw,BMW 7-Series,2015,3180000,230000.0,Дизель,3.0,320,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/7-series/689601834.html,2026-12-10 19:35,11,3180
+Skoda,Skoda Octavia,2013,799000,159516.0,Бензин,1.8,152,АКПП,Передний,Москва,https://auto.drom.ru/moscow/skoda/octavia/524057542.html,2026-12-10 19:35,13,799
+Kia,Kia Sportage,2013,1299000,161870.0,Бензин,2.0,150,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/kia/sportage/809066112.html,2026-12-10 19:35,13,1299
+Haval,Haval H5,2020,1199000,113310.0,Бензин,2.0,150,МКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/haval/h5/339005185.html,2026-12-10 19:35,6,1199
+Kia,Kia Ceed,2017,1049000,161000.0,Бензин,1.6,135,Робот,Передний,Москва,https://auto.drom.ru/moscow/kia/cee~d/374111946.html,2026-12-10 19:35,9,1049
+Mercedes-Benz,Mercedes-Benz M-Class,2014,2599000,179000.0,Дизель,3.0,249,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/m-class/153050273.html,2026-12-10 19:35,12,2599
+Porsche,Porsche Cayenne,2013,2950000,185000.0,Дизель,4.1,382,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/porsche/cayenne/492930244.html,2026-12-10 19:35,13,2950
+Toyota,Toyota RAV4,2026,4250000,0.0,Бензин,2.0,171,Вариатор,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/rav4/321133027.html,2026-12-10 19:35,0,4250
+Mazda,Mazda CX-5,2026,4750000,0.0,Бензин,2.0,150,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mazda/cx-5/854120958.html,2026-12-10 19:35,0,4750
+Gac,GAC M8,2026,4500000,0.0,Бензин,2.0,231,АКПП,Передний,Москва,https://auto.drom.ru/moscow/gac/trumpchi_m8/808630152.html,2026-12-10 19:35,0,4500
+Toyota,Toyota Land Cruiser Prado,2026,10500000,0.0,Дизель,2.8,204,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/land_cruiser_prado/709596961.html,2026-12-10 19:35,0,10500
+Gac,GAC Trumpchi S7,2026,5000000,0.0,Гибрид,1.5,160,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/gac/trumpchi_s7/285482800.html,2026-12-10 19:35,0,5000
+Audi,Audi Q3,2026,4000000,0.0,Бензин,1.5,160,Робот,Передний,Москва,https://auto.drom.ru/moscow/audi/q3/283463347.html,2026-12-10 19:35,0,4000
+Toyota,Toyota Highlander,2026,5500000,0.0,Бензин,2.0,248,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/highlander/441758257.html,2026-12-10 19:35,0,5500
+Mercedes-Benz,Mercedes-Benz E-Class,2019,4900000,37044.0,Бензин,2.0,245,АКПП,Задний,Москва,https://auto.drom.ru/moscow/mercedes-benz/e-class/686459803.html,2026-12-10 19:35,7,4900
+Hyundai,Hyundai Elantra,2008,199999,180000.0,Бензин,1.6,105,МКПП,Передний,Москва,https://auto.drom.ru/moscow/hyundai/elantra/701397988.html,2026-12-10 19:35,18,200
+Land,Land Rover Range Rover,2023,14270000,36224.0,Бензин,3.0,400,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/land_rover/range_rover/610164748.html,2026-12-10 19:35,3,14270
+Audi,Audi Q7,2018,4499000,189000.0,Дизель,3.0,286,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/audi/q7/811278729.html,2026-12-10 19:35,8,4499
+Porsche,Porsche Cayenne,2021,10490000,53000.0,Бензин,4.0,460,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/porsche/cayenne/944544675.html,2026-12-10 19:35,5,10490
+Peugeot,Peugeot 308,2013,649000,147210.0,Бензин,1.6,120,АКПП,Передний,Москва,https://auto.drom.ru/moscow/peugeot/308/658270326.html,2026-12-10 19:35,13,649
+Mitsubishi,Mitsubishi Outlander,2019,1749000,122100.0,Бензин,2.0,146,Вариатор,Полный (4WD),Москва,https://auto.drom.ru/moscow/mitsubishi/outlander/412804859.html,2026-12-10 19:35,7,1749
+Geely,Geely Coolray,2023,1679000,70641.0,Бензин,1.5,150,Робот,Передний,Москва,https://auto.drom.ru/moscow/geely/sx11/419315960.html,2026-12-10 19:35,3,1679
+Dodge,Dodge Journey,2012,1099000,167257.0,Бензин,3.6,283,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/dodge/journey/135519498.html,2026-12-10 19:35,14,1099
+Skoda,Skoda Superb,2013,985000,167309.0,Бензин,1.8,152,АКПП,Передний,Москва,https://auto.drom.ru/moscow/skoda/superb/158527218.html,2026-12-10 19:35,13,985
+Honda,Honda CR-V,2014,1750000,220000.0,Бензин,2.4,190,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/honda/cr-v/923230089.html,2026-12-10 19:35,12,1750
+Cadillac,Cadillac Escalade,2026,19600000,0.0,Бензин,6.2,420,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/cadillac/escalade/404852072.html,2026-12-10 19:35,0,19600
+Geely,Geely Galaxy Starshine 7,2026,3740000,0.0,Гибрид,1.5,112,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/geely/galaxy_star_7/422933685.html,2026-12-10 19:35,0,3740
+Infiniti,Infiniti FX37,2012,2199000,82000.0,Бензин,3.7,333,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/infiniti/fx37/541874426.html,2026-12-10 19:35,14,2199
+Exeed,EXEED RX,2023,2750000,41000.0,Бензин,2.0,249,Робот,Полный (4WD),Москва,https://auto.drom.ru/moscow/cheryexeed/rx/599582553.html,2026-12-10 19:35,3,2750
+Bmw,BMW 3-Series,1996,500000,120000.0,Бензин,2.0,150,МКПП,Задний,Москва,https://auto.drom.ru/moscow/bmw/3-series/714237000.html,2026-12-10 19:35,30,500
+Mitsubishi,Mitsubishi Pajero,2011,1395000,287000.0,Бензин,3.8,250,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mitsubishi/pajero/850653550.html,2026-12-10 19:35,15,1395
+Mercedes-Benz,Mercedes-Benz S-Class,2006,1200000,290000.0,Бензин,5.5,388,АКПП,Задний,Москва,https://auto.drom.ru/moscow/mercedes-benz/s-class/816296507.html,2026-12-10 19:35,20,1200
+Changan,Changan CS75 Plus,2023,1850000,43900.0,Бензин,1.5,167,АКПП,Передний,Москва,https://auto.drom.ru/moscow/changan/cs75_plus/505223910.html,2026-12-10 19:35,3,1850
+Ram,RAM 1500,2024,16290000,1929.0,Бензин,6.2,702,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/ram/1500/387253545.html,2026-12-10 19:35,2,16290
+Ram,RAM 1500,2023,14990000,2174.0,Бензин,6.2,702,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/ram/1500/757427377.html,2026-12-10 19:35,3,14990
+Infiniti,Infiniti QX56,2011,1690000,210000.0,Бензин,5.6,405,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/infiniti/qx56/925891113.html,2026-12-10 19:35,15,1690
+Porsche,Porsche Cayenne,2018,7950000,107000.0,Бензин,4.0,550,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/porsche/cayenne/881977690.html,2026-12-10 19:35,8,7950
+Citroen,Citroen Berlingo,2013,499000,167390.0,Бензин,1.6,90,МКПП,Передний,Москва,https://auto.drom.ru/moscow/citroen/berlingo/909605845.html,2026-12-10 19:35,13,499
+Volkswagen,Volkswagen Tiguan,2016,1349000,188406.0,Бензин,2.0,180,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/volkswagen/tiguan/810949902.html,2026-12-10 19:35,10,1349
+Lifan,Lifan X60,2013,485000,163000.0,Бензин,1.8,128,МКПП,Передний,Москва,https://auto.drom.ru/moscow/lifan/x60/820735337.html,2026-12-10 19:35,13,485
+Kia,Kia Rio,2012,599000,175278.0,Бензин,1.6,123,АКПП,Передний,Москва,https://auto.drom.ru/moscow/kia/rio/795815788.html,2026-12-10 19:35,14,599
+Suzuki,Suzuki SX4,2011,799000,146900.0,Бензин,1.6,112,АКПП,Передний,Москва,https://auto.drom.ru/moscow/suzuki/sx4/320891763.html,2026-12-10 19:35,15,799
+Peugeot,Peugeot Traveller,2019,3333333,140000.0,Дизель,2.0,150,АКПП,Передний,Москва,https://auto.drom.ru/moscow/peugeot/traveller/557417928.html,2026-12-10 19:35,7,3333
+Volvo,Volvo XC90,2018,2880000,131000.0,Бензин,2.0,254,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/volvo/xc90/906711535.html,2026-12-10 19:35,8,2880
+Dodge,Dodge Ram,2012,6700000,167000.0,Дизель,6.7,350,МКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/dodge/ram/370387620.html,2026-12-10 19:35,14,6700
+Haval,Haval H9,2024,3921000,33000.0,Дизель,2.4,184,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/haval/h9/870384391.html,2026-12-10 19:35,2,3921
+Kia,Kia Sorento,2017,2349000,143170.0,Дизель,2.2,200,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/kia/sorento/709835653.html,2026-12-10 19:35,9,2349
+Kia,Kia Optima,2019,1749000,117963.0,Бензин,2.4,188,АКПП,Передний,Москва,https://auto.drom.ru/moscow/kia/optima/635857709.html,2026-12-10 19:35,7,1749
+Hyundai,Hyundai Solaris,2011,575000,186000.0,Бензин,1.6,123,МКПП,Передний,Москва,https://auto.drom.ru/moscow/hyundai/solaris/577010331.html,2026-12-10 19:35,15,575
+Renault,Renault Kaptur,2019,1349000,118000.0,Бензин,2.0,143,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/renault/kaptur/246545129.html,2026-12-10 19:35,7,1349
+Mitsubishi,Mitsubishi Outlander,2013,1249000,146340.0,Бензин,2.4,167,Вариатор,Полный (4WD),Москва,https://auto.drom.ru/moscow/mitsubishi/outlander/213871550.html,2026-12-10 19:35,13,1249
+Li,Li L7,2025,7500000,,Гибрид,1.5,154,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/li/l7/679130164.html,2026-12-10 19:35,1,7500
+Toyota,Toyota bZ3X,2026,2850000,0.0,Электро,,204,АКПП,Передний,Китай→Москва,https://auto.drom.ru/moscow/toyota/bz3x/753621478.html,2026-12-10 19:35,0,2850
+Changan,Changan Qiyuan Nevo A06,2026,2690000,0.0,Гибрид,1.5,98,АКПП,Задний,Китай→Москва,https://auto.drom.ru/moscow/changan/qiyuan_a06/458783313.html,2026-12-10 19:35,0,2690
+Hyundai,Hyundai Santa Fe,2021,2850000,68513.0,Дизель,2.2,202,Робот,Передний,Москва,https://auto.drom.ru/moscow/hyundai/santa_fe/431774045.html,2026-12-10 19:35,5,2850
+Bmw,BMW X5,2020,6000000,111000.0,Бензин,3.0,340,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x5/211341198.html,2026-12-10 19:35,6,6000
+Mercedes-Benz,Mercedes-Benz E-Class,2022,6200000,87000.0,Бензин,3.0,435,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/e-class/840838878.html,2026-12-10 19:35,4,6200
+Mazda,Mazda CX-8,2019,2249999,113200.0,Дизель,2.2,190,АКПП,Передний,Москва,https://auto.drom.ru/moscow/mazda/cx-8/234134254.html,2026-12-10 19:35,7,2250
+Zeekr,Zeekr 9X,2026,13300000,0.0,Гибрид,2.0,279,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/zeekr/9x/739635161.html,2026-12-10 19:35,0,13300
+Honda,Honda Accord,2011,1300000,252500.0,Бензин,2.4,200,АКПП,Передний,Москва,https://auto.drom.ru/moscow/honda/accord/519454272.html,2026-12-10 19:35,15,1300
+Audi,Audi A3,2015,1350000,220000.0,Бензин,1.4,125,Робот,Передний,Москва,https://auto.drom.ru/moscow/audi/a3/658129199.html,2026-12-10 19:35,11,1350
+Lexus,Lexus RX300,2019,3490000,230000.0,Бензин,2.0,238,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/lexus/rx300/763764938.html,2026-12-10 19:35,7,3490
+Ford,Ford EcoSport,2020,1225000,78000.0,Бензин,1.0,125,АКПП,Передний,Москва,https://auto.drom.ru/moscow/ford/ecosport/321217641.html,2026-12-10 19:35,6,1225
+Zeekr,Zeekr 9X,2026,12600000,0.0,Гибрид,2.0,279,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/zeekr/9x/274755904.html,2026-12-10 19:35,0,12600
+Kia,Kia Sorento,2005,800000,166000.0,Бензин,2.4,139,МКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/kia/sorento/200129583.html,2026-12-10 19:35,21,800
+Porsche,Porsche Macan,2021,6000000,66000.0,Бензин,3.0,354,Робот,Полный (4WD),Москва,https://auto.drom.ru/moscow/porsche/macan/855368621.html,2026-12-10 19:35,5,6000
+Kia,Kia Sportage,2019,2550000,64000.0,Дизель,2.0,186,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/kia/sportage/502256616.html,2026-12-10 19:35,7,2550
+Volvo,Volvo XC90,2019,3850000,118000.0,Дизель,2.0,235,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/volvo/xc90/665492650.html,2026-12-10 19:35,7,3850
+Foton,Foton Tunland G9,2026,3979000,0.0,Дизель,2.0,163,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/foton/tunland_g9/385407351.html,2026-12-10 19:35,0,3979
+Mercedes-Benz,Mercedes-Benz E-Class,2020,4600000,32500.0,Бензин,2.0,211,АКПП,Задний,Москва,https://auto.drom.ru/moscow/mercedes-benz/e-class/166058669.html,2026-12-10 19:35,6,4600
+Mercedes-Benz,Mercedes-Benz E-Class,2020,4490000,28153.0,Бензин,2.0,211,АКПП,Задний,Москва,https://auto.drom.ru/moscow/mercedes-benz/e-class/690339499.html,2026-12-10 19:35,6,4490
+Kia,Kia Sportage,2021,2920000,62000.0,Дизель,2.0,184,АКПП,Передний,Москва,https://auto.drom.ru/moscow/kia/sportage/534137965.html,2026-12-10 19:35,5,2920
+Skoda,Skoda Octavia,2017,1700000,172000.0,Бензин,1.8,180,Робот,Передний,Москва,https://auto.drom.ru/moscow/skoda/octavia/763354740.html,2026-12-10 19:35,9,1700
+Лада,Лада 4x4 2121 Нива,2019,630000,75700.0,Бензин,1.7,83,МКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/lada/2121_4x4_niva/809167592.html,2026-12-10 19:35,7,630
+Citroen,Citroen C-Elysee,2013,500000,132000.0,Бензин,1.6,115,АКПП,Передний,Москва,https://auto.drom.ru/moscow/citroen/c-elysee/576010868.html,2026-12-10 19:35,13,500
+Bmw,BMW 3-Series,2020,3990000,40000.0,Бензин,2.0,184,АКПП,Задний,Москва,https://auto.drom.ru/moscow/bmw/3-series/935807314.html,2026-12-10 19:35,6,3990
+Chevrolet,Chevrolet Silverado,2021,5000000,74000.0,Бензин,5.3,355,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/chevrolet/silverado/330491823.html,2026-12-10 19:35,5,5000
+Volkswagen,Volkswagen Tharu XR,2025,2960000,,Бензин,1.5,160,Робот,Передний,Москва,https://auto.drom.ru/moscow/volkswagen/tharu_xr/776041045.html,2026-12-10 19:35,1,2960
+Peugeot,Peugeot 308,2008,415000,183000.0,Бензин,1.6,120,АКПП,Передний,Москва,https://auto.drom.ru/moscow/peugeot/308/248791269.html,2026-12-10 19:35,18,415
+Volkswagen,Volkswagen Passat,2018,2190000,83000.0,Бензин,1.4,150,Робот,Передний,Москва,https://auto.drom.ru/moscow/volkswagen/passat/306526762.html,2026-12-10 19:35,8,2190
+Opel,Opel Astra,2012,850000,115705.0,Бензин,1.4,140,АКПП,Передний,Москва,https://auto.drom.ru/moscow/opel/astra/404716647.html,2026-12-10 19:35,14,850
+Tank,Tank 500,2024,4350000,66375.0,Гибрид,3.0,299,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/tank/500/372778868.html,2026-12-10 19:35,2,4350
+Skoda,Skoda Octavia,2014,895000,198563.0,Бензин,1.6,110,АКПП,Передний,Москва,https://auto.drom.ru/moscow/skoda/octavia/735623602.html,2026-12-10 19:35,12,895
+Gac,GAC Trumpchi S7,2026,5020000,2.0,Гибрид,1.5,160,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/gac/trumpchi_s7/418388440.html,2026-12-10 19:35,0,5020
+Bmw,BMW M3,2022,12300000,14100.0,Бензин,3.0,510,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/m3/705970919.html,2026-12-10 19:35,4,12300
+Mercedes-Benz,Mercedes-Benz GLE-Class,2019,5750000,106000.0,Бензин,3.0,367,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/gle-class/231974565.html,2026-12-10 19:35,7,5750
+Mercedes-Benz,Mercedes-Benz C-Class,2023,4600000,28552.0,Бензин,2.0,204,АКПП,Задний,Москва,https://auto.drom.ru/moscow/mercedes-benz/c-class/248077910.html,2026-12-10 19:35,3,4600
+Hyundai,Hyundai Tucson,2024,3050000,7100.0,Бензин,1.5,200,АКПП,Передний,Москва,https://auto.drom.ru/moscow/hyundai/tucson/410227412.html,2026-12-10 19:35,2,3050
+Chery,Chery Tiggo 7L,2025,2125000,8400.0,Бензин,1.6,150,Робот,Передний,Москва,https://auto.drom.ru/moscow/chery/tiggo_7l/717879199.html,2026-12-10 19:35,1,2125
+Geely,Geely Jiaji,2021,1700000,110000.0,Гибрид,1.5,210,АКПП,Передний,Москва,https://auto.drom.ru/moscow/geely/jiaji/103624124.html,2026-12-10 19:35,5,1700
+Toyota,Toyota Land Cruiser Prado,2018,3850000,283452.0,Бензин,4.0,249,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/land_cruiser_prado/322522050.html,2026-12-10 19:35,8,3850
+Bmw,BMW X6,2019,3300000,225000.0,Дизель,3.0,249,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x6/430057166.html,2026-12-10 19:35,7,3300
+Bmw,BMW X5,2021,6600000,102600.0,Бензин,3.0,340,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x5/427008495.html,2026-12-10 19:35,5,6600
+Tesla,Tesla Model X,2022,8230000,60000.0,Электро,,1020,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/tesla/model_x/890068525.html,2026-12-10 19:35,4,8230
+Bmw,BMW 3-Series,2019,2950000,147800.0,Дизель,2.0,190,АКПП,Задний,Москва,https://auto.drom.ru/moscow/bmw/3-series/714690199.html,2026-12-10 19:35,7,2950
+Toyota,Toyota Crown,2018,2850000,176000.0,Гибрид,2.5,184,Вариатор,Задний,Москва,https://auto.drom.ru/moscow/toyota/crown/312442591.html,2026-12-10 19:35,8,2850
+Audi,Audi E5 Sportback,2025,4100000,8500.0,Электро,,408,АКПП,Задний,Москва,https://auto.drom.ru/moscow/audi/e5_sportback/187379286.html,2026-12-10 19:35,1,4100
+Toyota,Toyota Tacoma,2026,11203800,0.0,Гибрид,2.4,278,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/tacoma/867743573.html,2026-12-10 19:35,0,11204
+Nissan,Nissan Armada,2026,16061800,0.0,Бензин,3.5,460,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/nissan/armada/925364253.html,2026-12-10 19:35,0,16062
+Lexus,Lexus LX600,2025,21516000,,Бензин,3.4,409,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/lexus/lx600/526158459.html,2026-12-10 19:35,1,21516
+Infiniti,Infiniti QX80,2026,19999000,0.0,Бензин,3.5,450,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/infiniti/qx80/557075380.html,2026-12-10 19:35,0,19999
+Lexus,Lexus LX700h,2025,18646600,,Гибрид,3.4,457,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/lexus/lx700h/849308547.html,2026-12-10 19:35,1,18647
+Dodge,Dodge Charger,2026,14338000,0.0,Бензин,3.0,550,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/dodge/charger/429052906.html,2026-12-10 19:35,0,14338
+Suzuki,Suzuki Xbee,2018,1520000,108000.0,Гибрид,1.0,99,АКПП,Передний,Москва,https://auto.drom.ru/moscow/suzuki/xbee/548720251.html,2026-12-10 19:35,8,1520
+Audi,Audi Q8,2018,5380000,119000.0,Гибрид,3.0,340,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/audi/q8/939682305.html,2026-12-10 19:35,8,5380
+Mercedes-Benz,Mercedes-Benz C-Class,2016,1795000,118165.0,Бензин,1.6,156,АКПП,Задний,Москва,https://auto.drom.ru/moscow/mercedes-benz/c-class/739211433.html,2026-12-10 19:35,10,1795
+Toyota,Toyota Camry,2008,870000,203000.0,Бензин,2.4,167,МКПП,Передний,Москва,https://auto.drom.ru/moscow/toyota/camry/694796280.html,2026-12-10 19:35,18,870
+Toyota,Toyota Land Cruiser,2022,9990000,57035.0,Бензин,3.4,415,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/land_cruiser/113053035.html,2026-12-10 19:35,4,9990
+Bmw,BMW X3,2014,1630000,198000.0,Бензин,2.0,184,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x3/230382537.html,2026-12-10 19:35,12,1630
+Jeep,Jeep Wrangler,2026,7990000,4126.0,Бензин,2.0,272,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/jeep/wrangler/225855098.html,2026-12-10 19:35,0,7990
+Jeep,Jeep Wrangler,2026,8250000,30.0,Бензин,2.0,272,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/jeep/wrangler/522432948.html,2026-12-10 19:35,0,8250
+Ram,RAM 1500,2026,9190000,30.0,Бензин,3.0,540,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/ram/1500/247276086.html,2026-12-10 19:35,0,9190
+Mercedes-Benz,Mercedes-Benz C-Class,2017,2350000,231000.0,Бензин,2.0,184,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/c-class/680244733.html,2026-12-10 19:35,9,2350
+Toyota,Toyota Wildlander,2021,3060000,49377.0,Бензин,2.0,171,Вариатор,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/wildlander/257236352.html,2026-12-10 19:35,5,3060
+Land,Land Rover Range Rover,2016,5200000,231882.0,Дизель,4.4,339,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/land_rover/range_rover/299284013.html,2026-12-10 19:35,10,5200
+Mercedes-Benz,Mercedes-Benz GLS-Class,2025,16290000,10000.0,Гибрид,3.0,367,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/gls-class/851034700.html,2026-12-10 19:35,1,16290
+Porsche,Porsche Panamera,2022,9050000,45000.0,Бензин,2.9,330,Робот,Полный (4WD),Москва,https://auto.drom.ru/moscow/porsche/panamera/391577305.html,2026-12-10 19:35,4,9050
+Bmw,BMW X5,2021,7600000,96000.0,Дизель,3.0,286,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x5/132697369.html,2026-12-10 19:35,5,7600
+Audi,Audi Q7,2021,7140000,30599.0,Гибрид,3.0,340,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/audi/q7/672360370.html,2026-12-10 19:35,5,7140
+Mitsubishi,Mitsubishi Eclipse Cross,2019,1700000,113000.0,Бензин,1.5,150,Вариатор,Полный (4WD),Москва,https://auto.drom.ru/moscow/mitsubishi/eclipse_cross/785486615.html,2026-12-10 19:35,7,1700
+Mazda,Mazda CX-5,2017,2240000,125000.0,Бензин,2.5,187,АКПП,Передний,Москва,https://auto.drom.ru/moscow/mazda/cx-5/486586364.html,2026-12-10 19:35,9,2240
+Mercedes-Benz,Mercedes-Benz GLE-Class,2019,5490000,120000.0,Гибрид,3.0,367,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/gle-class/625263423.html,2026-12-10 19:35,7,5490
+Zeekr,Zeekr 9X,2025,29500000,7.0,Гибрид,2.0,279,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/zeekr/9x/790561295.html,2026-12-10 19:35,1,29500
+Hyundai,Hyundai Solaris,2015,500000,292700.0,Бензин,1.6,123,МКПП,Передний,Москва,https://auto.drom.ru/moscow/hyundai/solaris/744883979.html,2026-12-10 19:35,11,500
+Porsche,Porsche Cayenne,2020,8500000,85000.0,Бензин,3.0,340,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/porsche/cayenne/499371759.html,2026-12-10 19:35,6,8500
+Ram,RAM 1500,2026,9990000,10.0,Бензин,3.0,540,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/ram/1500/903073399.html,2026-12-10 19:35,0,9990
+Ram,RAM 1500,2026,9450000,20.0,Бензин,3.0,540,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/ram/1500/912675601.html,2026-12-10 19:35,0,9450
+Mercedes-Benz,Mercedes-Benz GLE-Class,2024,11299999,10.0,Гибрид,3.0,381,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/gle-class/433636864.html,2026-12-10 19:35,2,11300
+Ram,RAM 1500,2026,17199999,10.0,Бензин,3.0,540,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/ram/1500/372050910.html,2026-12-10 19:35,0,17200
+Infiniti,Infiniti QX80,2026,17399999,20.0,Бензин,3.5,450,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/infiniti/qx80/585665840.html,2026-12-10 19:35,0,17400
+Infiniti,Infiniti QX80,2026,14999999,10.0,Бензин,3.5,450,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/infiniti/qx80/111868096.html,2026-12-10 19:35,0,15000
+Mercedes-Benz,Mercedes-Benz G-Class,2015,6150000,96000.0,Бензин,5.5,544,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/g-class/53549221.html,2026-12-10 19:35,11,6150
+Лада,Лада Нива Легенд,2024,2700000,6000.0,Бензин,1.7,83,МКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/lada/niva_legend/849611374.html,2026-12-10 19:35,2,2700
+Opel,Opel Astra,2011,639000,151000.0,Бензин,1.8,140,МКПП,Передний,Саратов,https://auto.drom.ru/saratov/opel/astra/215103639.html,2026-12-10 19:35,15,639
+Toyota,Toyota Camry,2016,1799999,148450.0,Бензин,2.5,181,АКПП,Передний,Москва,https://auto.drom.ru/moscow/toyota/camry/107910889.html,2026-12-10 19:35,10,1800
+Honda,Honda Accord,1999,85000,400000.0,Бензин,1.6,116,МКПП,Передний,Санкт-Петербург,https://auto.drom.ru/spb/honda/accord/595013085.html,2026-12-10 19:35,27,85
+Geely,Geely Galaxy Starship 7,2025,3180000,8000.0,Гибрид,1.5,112,АКПП,Передний,Нефтеюганск,https://auto.drom.ru/nefteyugansk/geely/galaxy_starship_7/168524326.html,2026-12-10 19:35,1,3180
+Лада,Лада 2112,2005,299000,79000.0,Бензин,1.6,89,МКПП,Передний,Саратов,https://auto.drom.ru/saratov/lada/2112/123179568.html,2026-12-10 19:35,21,299
+Toyota,Toyota RAV4,2026,4850000,3000.0,Бензин,2.0,171,Вариатор,Полный (4WD),Краснодар,https://auto.drom.ru/krasnodar/toyota/rav4/390565642.html,2026-12-10 19:35,0,4850
+Mitsubishi,Mitsubishi Galant,2008,360000,238950.0,Бензин,2.4,158,АКПП,Передний,Норильск,https://auto.drom.ru/norilsk/mitsubishi/galant/201773479.html,2026-12-10 19:35,18,360
+Лада,Лада 2110,2000,119000,325000.0,Бензин,1.5,78,МКПП,Передний,Саратов,https://auto.drom.ru/saratov/lada/2110/460168896.html,2026-12-10 19:35,26,119
+Changan,Changan CS35,2014,1100000,54000.0,Бензин,1.6,113,АКПП,Передний,Саратов,https://auto.drom.ru/saratov/changan/cs35/311588376.html,2026-12-10 19:35,12,1100
+Лада,Лада Х-рей,2017,699000,,Бензин,1.6,106,МКПП,Передний,Саратов,https://auto.drom.ru/saratov/lada/xray/407124257.html,2026-12-10 19:35,9,699
+Renault,Renault Logan Stepway,2021,1490000,11900.0,Бензин,1.6,82,МКПП,Передний,Саратов,https://auto.drom.ru/saratov/renault/logan_stepway/919972064.html,2026-12-10 19:35,5,1490
+Toyota,Toyota RAV4,2004,585000,370000.0,Бензин,2.0,155,АКПП,Полный (4WD),Екатеринбург,https://auto.drom.ru/ekaterinburg/toyota/rav4/526114193.html,2026-12-10 19:35,22,585
+Hyundai,Hyundai ix35,2013,1490000,143000.0,Дизель,2.0,184,АКПП,Полный (4WD),Саратов,https://auto.drom.ru/saratov/hyundai/ix35/345724544.html,2026-12-10 19:35,13,1490
+Renault,Renault Fluence,2012,639000,,Бензин,1.6,106,МКПП,Передний,Саратов,https://auto.drom.ru/saratov/renault/fluence/792064931.html,2026-12-10 19:35,14,639
+Газ,ГАЗ 3102 Волга,2007,135000,200000.0,Бензин,2.4,137,МКПП,Задний,Архангельск,https://auto.drom.ru/arhangelsk/gaz/3102_volga/299280425.html,2026-12-10 19:35,19,135
+Mercedes-Benz,Mercedes-Benz GLE Coupe,2022,10500000,25000.0,Дизель,2.9,330,АКПП,Полный (4WD),Владивосток,https://auto.drom.ru/vladivostok/mercedes-benz/gle_coupe/405272407.html,2026-12-10 19:35,4,10500
+Opel,Opel Insignia,2013,900000,191000.0,Бензин,1.8,140,МКПП,Передний,Саратов,https://auto.drom.ru/saratov/opel/insignia/691810284.html,2026-12-10 19:35,13,900
+Лада,Лада 2104,2008,275000,81726.0,Бензин,1.6,74,МКПП,Задний,Курагино,https://auto.drom.ru/kuragino/lada/2104/363604341.html,2026-12-10 19:35,18,275
+Ford,Ford Focus,2019,1320000,57000.0,Бензин,1.6,125,Робот,Передний,Красногвардейское,https://auto.drom.ru/krasnogvardeyskoe/ford/focus/251752891.html,2026-12-10 19:35,7,1320
+Лада,Лада 4x4 2121 Нива,2019,375000,126000.0,Бензин,1.7,83,МКПП,Полный (4WD),Элиста,https://auto.drom.ru/elista/lada/2121_4x4_niva/324506904.html,2026-12-10 19:35,7,375
+Lexus,Lexus RX300,2026,7499000,0.0,Бензин,2.0,248,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/lexus/rx300/522200235.html,2026-12-10 19:35,0,7499
+Лада,Лада 2107,2011,250000,90000.0,Бензин,1.6,72,МКПП,Задний,Тюмень,https://auto.drom.ru/tyumen/lada/2107/214043561.html,2026-12-10 19:35,15,250
+Hyundai,Hyundai Solaris,2016,670000,236000.0,Бензин,1.4,107,МКПП,Передний,Сургут,https://auto.drom.ru/surgut/hyundai/solaris/575126227.html,2026-12-10 19:35,10,670
+Toyota,Toyota Corolla,1996,195000,330000.0,Бензин,1.5,100,АКПП,Передний,Курган,https://auto.drom.ru/kurgan/toyota/corolla/692273146.html,2026-12-10 19:35,30,195
+Лада,Лада Гранта,2024,700000,35000.0,Бензин,1.6,90,МКПП,Передний,Екатеринбург,https://auto.drom.ru/ekaterinburg/lada/granta/933740026.html,2026-12-10 19:35,2,700
+Honda,Honda Freed Spike,2014,1200000,138629.0,Бензин,1.5,118,Вариатор,Передний,Новосибирск,https://auto.drom.ru/novosibirsk/honda/freed_spike/154018519.html,2026-12-10 19:35,12,1200
+Toyota,Toyota Caldina,1999,440000,364000.0,Бензин,2.0,135,АКПП,Полный (4WD),Томск,https://auto.drom.ru/tomsk/toyota/caldina/327112045.html,2026-12-10 19:35,27,440
+Hyundai,Hyundai Santa Fe,2017,2600000,168000.0,Бензин,2.4,188,АКПП,Полный (4WD),Новосибирск,https://auto.drom.ru/novosibirsk/hyundai/santa_fe/221439207.html,2026-12-10 19:35,9,2600
+Nissan,Nissan Serena,2017,1400000,238000.0,Гибрид,2.0,150,Вариатор,Передний,Новокузнецк,https://auto.drom.ru/novokuznetsk/nissan/serena/179009512.html,2026-12-10 19:35,9,1400
+Лада,Лада 2114 Самара,2007,220000,150000.0,Бензин,1.6,80,МКПП,Передний,Шахты,https://auto.drom.ru/shahty/lada/2114/139750428.html,2026-12-10 19:35,19,220
+Nissan,Nissan Juke,2014,1250000,69000.0,Бензин,1.6,117,Вариатор,Передний,Шахты,https://auto.drom.ru/shahty/nissan/juke/590470910.html,2026-12-10 19:35,12,1250
+Уаз,УАЗ Патриот,2018,750000,140000.0,Бензин,2.7,135,МКПП,Полный (4WD),Шахты,https://auto.drom.ru/shahty/uaz/patriot/623680207.html,2026-12-10 19:35,8,750
+Ford,Ford Fiesta,2008,299000,136233.0,Бензин,1.4,80,МКПП,Передний,Саратов,https://auto.drom.ru/saratov/ford/fiesta/710886233.html,2026-12-10 19:35,18,299
+Audi,Audi A6,2021,3250000,106000.0,Гибрид,2.0,245,Робот,Полный (4WD),Краснодар,https://auto.drom.ru/krasnodar/audi/a6/208001370.html,2026-12-10 19:35,5,3250
+Chevrolet,Chevrolet Cruze,2001,359000,189000.0,Бензин,1.3,88,АКПП,Полный (4WD),Хабаровск,https://auto.drom.ru/habarovsk/chevrolet/cruze/571126448.html,2026-12-10 19:35,25,359
+Nissan,Nissan Serena,1999,525000,226000.0,Бензин,2.0,145,Вариатор,Передний,Красноярск,https://auto.drom.ru/krasnoyarsk/nissan/serena/744812953.html,2026-12-10 19:35,27,525
+Volkswagen,Volkswagen Touareg,2004,240000,200000.0,Бензин,3.2,220,АКПП,Полный (4WD),Красноярск,https://auto.drom.ru/krasnoyarsk/volkswagen/touareg/124822733.html,2026-12-10 19:35,22,240
+Лада,Лада 2110,2005,75000,300000.0,Бензин,1.5,92,МКПП,Передний,Самара,https://auto.drom.ru/samara/lada/2110/761636537.html,2026-12-10 19:35,21,75
+Kia,Kia Ceed,2022,2499000,149000.0,Бензин,1.6,128,АКПП,Передний,Томск,https://auto.drom.ru/tomsk/kia/cee~d/102195052.html,2026-12-10 19:35,4,2499
+Mazda,Mazda CX-5,2019,2350000,145000.0,Бензин,2.5,194,АКПП,Полный (4WD),Можга,https://auto.drom.ru/mozhga/mazda/cx-5/399571500.html,2026-12-10 19:35,7,2350
+Daewoo,Daewoo Nexia,2011,130000,195000.0,Бензин,1.6,109,МКПП,Передний,Богданович,https://auto.drom.ru/bogdanovich/daewoo/nexia/324100231.html,2026-12-10 19:35,15,130
+Honda,Honda Fit Shuttle,2013,690000,111000.0,Гибрид,1.3,88,Вариатор,Передний,Япония→Владивосток,https://auto.drom.ru/vladivostok/honda/fit_shuttle/572446241.html,2026-12-10 19:35,13,690
+Mazda,Mazda Mazda3,2019,1000000,162000.0,Бензин,1.5,111,АКПП,Передний,Япония→Владивосток,https://auto.drom.ru/vladivostok/mazda/mazda3/253516415.html,2026-12-10 19:35,7,1000
+Honda,Honda Stream,2011,950000,136000.0,Бензин,1.8,140,АКПП,Передний,Япония→Владивосток,https://auto.drom.ru/vladivostok/honda/stream/452902576.html,2026-12-10 19:35,15,950
+Toyota,Toyota Land Cruiser,1996,2650000,257626.0,Бензин,4.5,215,АКПП,Полный (4WD),Омск,https://auto.drom.ru/omsk/toyota/land_cruiser/102950825.html,2026-12-10 19:35,30,2650
+Opel,Opel Antara,2011,845000,251150.0,Бензин,2.4,140,АКПП,Полный (4WD),Омск,https://auto.drom.ru/omsk/opel/antara/359060620.html,2026-12-10 19:35,15,845
+Mitsubishi,Mitsubishi Outlander,2009,1035000,254000.0,Бензин,2.0,147,Вариатор,Передний,Омск,https://auto.drom.ru/omsk/mitsubishi/outlander/366012254.html,2026-12-10 19:35,17,1035
+Infiniti,Infiniti QX60,2018,2235000,115968.0,Бензин,3.5,262,Вариатор,Полный (4WD),Омск,https://auto.drom.ru/omsk/infiniti/qx60/385241008.html,2026-12-10 19:35,8,2235
+Mazda,Mazda Mazda6,2013,1125000,237129.0,Бензин,2.0,150,АКПП,Передний,Омск,https://auto.drom.ru/omsk/mazda/mazda6/512354107.html,2026-12-10 19:35,13,1125
+Ford,Ford Fusion,2014,1235000,230294.0,Бензин,1.5,181,АКПП,Передний,Омск,https://auto.drom.ru/omsk/ford/fusion/565352625.html,2026-12-10 19:35,12,1235
+Toyota,Toyota RAV4,2021,3045000,183000.0,Бензин,2.5,199,АКПП,Полный (4WD),Омск,https://auto.drom.ru/omsk/toyota/rav4/663046249.html,2026-12-10 19:35,5,3045
+Geely,Geely Monjaro,2024,3499999,40000.0,Гибрид,1.5,163,АКПП,Передний,Краснодар,https://auto.drom.ru/krasnodar/geely/monjaro/670150712.html,2026-12-10 19:35,2,3500
+Toyota,Toyota Camry,2011,975000,173000.0,Бензин,3.5,277,АКПП,Передний,Омск,https://auto.drom.ru/omsk/toyota/camry/837519730.html,2026-12-10 19:35,15,975
+Mitsubishi,Mitsubishi Outlander,2019,1785000,153284.0,Бензин,2.0,146,Вариатор,Передний,Омск,https://auto.drom.ru/omsk/mitsubishi/outlander/853786722.html,2026-12-10 19:35,7,1785
+Infiniti,Infiniti QX80,2021,5950000,120020.0,Бензин,5.6,405,АКПП,Полный (4WD),Омск,https://auto.drom.ru/omsk/infiniti/qx80/881560401.html,2026-12-10 19:35,5,5950
+Lexus,Lexus LX570,2013,4350000,208078.0,Бензин,5.7,367,АКПП,Полный (4WD),Омск,https://auto.drom.ru/omsk/lexus/lx570/882177543.html,2026-12-10 19:35,13,4350
+Audi,Audi A4,2017,1290000,136000.0,Бензин,1.4,150,Робот,Передний,Япония→Владивосток,https://auto.drom.ru/vladivostok/audi/a4/101939786.html,2026-12-10 19:35,9,1290
+Bmw,BMW X2,2018,1050000,140000.0,Бензин,1.5,140,Робот,Передний,Япония→Владивосток,https://auto.drom.ru/vladivostok/bmw/x2/187687016.html,2026-12-10 19:35,8,1050
+Opel,Opel Meriva,2016,1015766,161000.0,Дизель,1.6,136,МКПП,Передний,Беларусь→Москва,https://auto.drom.ru/moscow/opel/meriva/422106211.html,2026-12-10 19:35,10,1016
+Лада,Лада Ларгус,2013,395000,277277.0,Бензин,1.6,84,МКПП,Передний,Киров,https://auto.drom.ru/kirov/lada/largus/590253698.html,2026-12-10 19:35,13,395
+Lifan,Lifan X60,2013,355000,192000.0,Бензин,1.8,128,МКПП,Передний,Челябинск,https://auto.drom.ru/chelyabinsk/lifan/x60/390910689.html,2026-12-10 19:35,13,355
+Kia,Kia Cerato,2013,715000,233500.0,Бензин,1.6,130,МКПП,Передний,Лянтор,https://auto.drom.ru/lyantor/kia/cerato/939268128.html,2026-12-10 19:35,13,715
+Nissan,Nissan DAYZ,2016,690000,132000.0,Бензин,0.7,49,Вариатор,Передний,Анапа,https://auto.drom.ru/anapa/nissan/dayz/321337007.html,2026-12-10 19:35,10,690
+Chevrolet,Chevrolet Cruze,2013,750000,226000.0,Бензин,1.4,140,АКПП,Передний,Первоуральск,https://auto.drom.ru/pervouralsk/chevrolet/cruze/827272207.html,2026-12-10 19:35,13,750
+Лада,Лада Калина,2012,170000,240000.0,Бензин,1.6,98,МКПП,Передний,Уфа,https://auto.drom.ru/ufa/lada/kalina/225869231.html,2026-12-10 19:35,14,170
+Opel,Opel Astra,2011,460000,187000.0,Бензин,1.8,140,АКПП,Передний,Тверь,https://auto.drom.ru/tver/opel/astra/453576183.html,2026-12-10 19:35,15,460
+Mitsubishi,Mitsubishi Space Wagon,2001,300000,350000.0,Бензин,2.0,133,МКПП,Передний,Курган,https://auto.drom.ru/kurgan/mitsubishi/space_wagon/836577706.html,2026-12-10 19:35,25,300
+Volkswagen,Volkswagen Jetta,2014,760000,291000.0,Бензин,1.6,85,МКПП,Передний,Богданович,https://auto.drom.ru/bogdanovich/volkswagen/jetta/294842550.html,2026-12-10 19:35,12,760
+Haval,Haval H3,2026,3249000,0.0,Бензин,1.5,177,Робот,Полный (4WD),Челябинск,https://auto.drom.ru/chelyabinsk/haval/h3/807126541.html,2026-12-10 19:35,0,3249
+Toyota,Toyota Land Cruiser,2014,4600000,270000.0,Дизель,4.5,235,АКПП,Полный (4WD),Барнаул,https://auto.drom.ru/barnaul/toyota/land_cruiser/633932159.html,2026-12-10 19:35,12,4600
+Лада,Лада 2115 Самара,2011,255000,181551.0,Бензин,1.6,80,МКПП,Передний,Иркутск,https://auto.drom.ru/irkutsk/lada/2115/378745372.html,2026-12-10 19:35,15,255
+Renault,Renault Logan,2015,695000,108300.0,Бензин,1.6,82,МКПП,Передний,Саратов,https://auto.drom.ru/saratov/renault/logan/240046461.html,2026-12-10 19:35,11,695
+Chery,Chery Tiggo 8 Pro,2022,1980000,64000.0,Бензин,1.6,186,Робот,Передний,Тимашевск,https://auto.drom.ru/timashevsk/chery/tiggo_8_pro/736251618.html,2026-12-10 19:35,4,1980
+Toyota,Toyota Probox,2002,390000,284000.0,Бензин,1.5,109,АКПП,Передний,Красноярск,https://auto.drom.ru/krasnoyarsk/toyota/probox/742004912.html,2026-12-10 19:35,24,390
+Лада,Лада Гранта,2019,610000,95000.0,Бензин,1.6,87,МКПП,Передний,Анжеро-Судженск,https://auto.drom.ru/anzhero-sudzhensk/lada/granta/342459298.html,2026-12-10 19:35,7,610
+Haval,Haval H6,2019,1430000,134200.0,Бензин,1.5,150,АКПП,Передний,Саратов,https://auto.drom.ru/saratov/haval/h6/537960643.html,2026-12-10 19:35,7,1430
+Suzuki,Suzuki Grand Vitara,2008,850000,186000.0,Бензин,2.0,140,АКПП,Полный (4WD),Красноярск,https://auto.drom.ru/krasnoyarsk/suzuki/grand_vitara/881946182.html,2026-12-10 19:35,18,850
+Mercedes-Benz,Mercedes-Benz CLS-Class,2014,2700000,180000.0,Бензин,5.5,558,Робот,Задний,Владивосток,https://auto.drom.ru/vladivostok/mercedes-benz/cls-class/124645776.html,2026-12-10 19:35,12,2700
+Toyota,Toyota Land Cruiser,2021,10000000,60000.0,Дизель,3.3,299,АКПП,Полный (4WD),Шахты,https://auto.drom.ru/shahty/toyota/land_cruiser/196315744.html,2026-12-10 19:35,5,10000
+Mazda,Mazda Demio,2000,70000,307000.0,Бензин,1.5,100,АКПП,Передний,Екатеринбург,https://auto.drom.ru/ekaterinburg/mazda/demio/116706466.html,2026-12-10 19:35,26,70
+Ford,Ford Fusion,2007,450000,190000.0,Бензин,1.6,100,АКПП,Передний,Курган,https://auto.drom.ru/kurgan/ford/fusion/725894539.html,2026-12-10 19:35,19,450
+Mitsubishi,Mitsubishi Galant,2001,200000,374360.0,Бензин,2.4,144,АКПП,Передний,Санкт-Петербург,https://auto.drom.ru/spb/mitsubishi/galant/446941128.html,2026-12-10 19:35,25,200
+Citroen,Citroen C4,2011,420000,259000.0,Бензин,1.6,120,АКПП,Передний,Ишим,https://auto.drom.ru/ishim/citroen/c4/819669754.html,2026-12-10 19:35,15,420
+Лада,Лада Калина,2007,165000,,Бензин,1.6,81,МКПП,Передний,Глазов,https://auto.drom.ru/glazov/lada/kalina/765023365.html,2026-12-10 19:35,19,165
+Ssangyong,SsangYong Actyon,2014,900000,300000.0,Бензин,2.0,149,АКПП,Передний,Каневская,https://auto.drom.ru/kanevskaya/ssang_yong/actyon/823191743.html,2026-12-10 19:35,12,900
+Лада,Лада Калина,2007,59000,,Бензин,1.6,80,МКПП,Передний,Набережные Челны,https://auto.drom.ru/naberezhnye-chelny/lada/kalina/715087133.html,2026-12-10 19:35,19,59
+Volkswagen,Volkswagen Touareg,2006,1300000,239593.0,Бензин,3.6,280,АКПП,Полный (4WD),Барнаул,https://auto.drom.ru/barnaul/volkswagen/touareg/796396340.html,2026-12-10 19:35,20,1300
+Лада,Лада Гранта,2022,759000,36000.0,Бензин,1.6,90,МКПП,Передний,Пенза,https://auto.drom.ru/penza/lada/granta/217203684.html,2026-12-10 19:35,4,759
+Toyota,Toyota Corolla,1998,140000,250000.0,Бензин,1.6,110,АКПП,Полный (4WD),Томск,https://auto.drom.ru/tomsk/toyota/corolla/236223182.html,2026-12-10 19:35,28,140
+Лада,Лада Калина Кросс,2017,649000,80000.0,Бензин,1.6,106,МКПП,Передний,Пенза,https://auto.drom.ru/penza/lada/kalina_cross/367808194.html,2026-12-10 19:35,9,649
+Kia,Kia K5,2021,1700000,375000.0,Бензин,2.0,150,АКПП,Передний,Санкт-Петербург,https://auto.drom.ru/spb/kia/k5/269399161.html,2026-12-10 19:35,5,1700
+Лада,Лада Калина,2011,393000,137000.0,Бензин,1.4,89,МКПП,Передний,Первомайское,https://auto.drom.ru/pervomayskoe-krym/lada/kalina/691852672.html,2026-12-10 19:35,15,393
+Лада,Лада Калина,2012,345000,123000.0,Бензин,1.6,81,МКПП,Передний,Пенза,https://auto.drom.ru/penza/lada/kalina/177436567.html,2026-12-10 19:35,14,345
+Mazda,Mazda Mazda6,2006,190000,200000.0,Бензин,2.0,147,АКПП,Передний,Барабинск,https://auto.drom.ru/barabinsk/mazda/mazda6/590577916.html,2026-12-10 19:35,20,190
+Mercedes-Benz,Mercedes-Benz S-Class,2019,6000000,98000.0,Гибрид,3.0,367,АКПП,Полный (4WD),Тольятти,https://auto.drom.ru/togliatti/mercedes-benz/s-class/637430581.html,2026-12-10 19:35,7,6000
+Citroen,Citroen Berlingo,2011,60000,,Бензин,1.4,75,МКПП,Передний,Чебоксары,https://auto.drom.ru/cheboksary/citroen/berlingo/854562299.html,2026-12-10 19:35,15,60
+Toyota,Toyota Vitz,2010,599000,100000.0,Бензин,1.0,71,Вариатор,Передний,Канск,https://auto.drom.ru/kansk/toyota/vitz/512771554.html,2026-12-10 19:35,16,599
+Ford,Ford C-MAX,2004,300000,306909.0,Бензин,2.0,145,МКПП,Передний,Екатеринбург,https://auto.drom.ru/ekaterinburg/ford/c-max/195097173.html,2026-12-10 19:35,22,300
+Москвич,Москвич 3,2023,1050000,46000.0,Бензин,1.5,150,Вариатор,Передний,Воронеж,https://auto.drom.ru/voronezh/moskvitch/3/585149583.html,2026-12-10 19:35,3,1050
+Лада,Лада Гранта,2019,649000,113000.0,Бензин,1.6,87,МКПП,Передний,Кемерово,https://auto.drom.ru/kemerovo/lada/granta/217909501.html,2026-12-10 19:35,7,649
+Лада,Лада 2114 Самара,2007,159000,206000.0,Бензин,1.6,81,МКПП,Передний,Пенза,https://auto.drom.ru/penza/lada/2114/248993260.html,2026-12-10 19:35,19,159
+Лада,Лада 2110,2005,85000,140000.0,Бензин,1.6,89,МКПП,Передний,Тольятти,https://auto.drom.ru/togliatti/lada/2110/935330066.html,2026-12-10 19:35,21,85
+Газ,ГАЗ 3110 Волга,2001,130000,130000.0,Бензин,2.3,130,МКПП,Задний,Тара,https://auto.drom.ru/tara/gaz/3110_volga/165574032.html,2026-12-10 19:35,25,130
+Toyota,Toyota Duet,2001,300000,256134.0,Бензин,1.0,64,АКПП,Передний,Омск,https://auto.drom.ru/omsk/toyota/duet/746629023.html,2026-12-10 19:35,25,300
+Volkswagen,Volkswagen Passat,2007,800000,254000.0,Бензин,2.0,150,АКПП,Передний,Новотроицк,https://auto.drom.ru/novotroitsk/volkswagen/passat/125440028.html,2026-12-10 19:35,19,800
+Skoda,Skoda Octavia,2023,2770000,6500.0,Бензин,1.4,150,Робот,Передний,Ялта,https://auto.drom.ru/yalta/skoda/octavia/313348346.html,2026-12-10 19:35,3,2770
+Mercedes-Benz,Mercedes-Benz GLE-Class,2022,8700000,30000.0,Гибрид,3.0,367,АКПП,Полный (4WD),Тюмень,https://auto.drom.ru/tyumen/mercedes-benz/gle-class/587823130.html,2026-12-10 19:35,4,8700
+Skoda,Skoda Rapid,2015,520370,169576.0,Бензин,1.6,105,АКПП,Передний,Улан-Удэ,https://auto.drom.ru/ulan-ude/skoda/rapid/273814841.html,2026-12-10 19:35,11,520
+Honda,Honda Fit,2018,1050000,301000.0,Гибрид,1.5,110,Робот,Передний,Новороссийск,https://auto.drom.ru/novorossiysk/honda/fit/105413681.html,2026-12-10 19:35,8,1050
+Datsun,Datsun on-DO,2015,465000,50636.0,Бензин,1.6,87,МКПП,Передний,Казань,https://auto.drom.ru/kazan/datsun/on-do/946549290.html,2026-12-10 19:35,11,465
+Kia,Kia Rio,2013,720000,213495.0,Бензин,1.6,123,МКПП,Передний,Казань,https://auto.drom.ru/kazan/kia/rio/517533782.html,2026-12-10 19:35,13,720
+Bmw,BMW 3-Series,2012,1350000,208906.0,Бензин,2.0,184,АКПП,Задний,Казань,https://auto.drom.ru/kazan/bmw/3-series/552005637.html,2026-12-10 19:35,14,1350
+Skoda,Skoda Rapid,2018,650000,,Бензин,1.6,90,МКПП,Передний,Пермь,https://auto.drom.ru/perm/skoda/rapid/688565340.html,2026-12-10 19:35,8,650
+Toyota,Toyota Corona Premio,2000,240000,400000.0,Бензин,1.8,115,АКПП,Передний,Красноярск,https://auto.drom.ru/krasnoyarsk/toyota/corona_premio/737586990.html,2026-12-10 19:35,26,240
+Suzuki,Suzuki Grand Vitara,2012,1298000,221060.0,Бензин,2.0,140,АКПП,Полный (4WD),Липецк,https://auto.drom.ru/lipetsk/suzuki/grand_vitara/788993263.html,2026-12-10 19:35,14,1298
+Лада,Лада Ларгус,2013,600000,200000.0,Бензин,1.6,105,МКПП,Передний,Новосибирск,https://auto.drom.ru/novosibirsk/lada/largus/826465846.html,2026-12-10 19:35,13,600
+Лада,Лада Приора,2014,299000,320000.0,Бензин,1.6,98,МКПП,Передний,Омск,https://auto.drom.ru/omsk/lada/priora/702756029.html,2026-12-10 19:35,12,299
+Nissan,Nissan Primera,2006,490000,289000.0,Бензин,1.6,109,МКПП,Передний,Благовещенка,https://auto.drom.ru/blagoveshchenka/nissan/primera/920400398.html,2026-12-10 19:35,20,490
+Toyota,Toyota Corolla,2010,799000,192000.0,Бензин,1.6,124,АКПП,Передний,Рыбинск,https://auto.drom.ru/rybinsk/toyota/corolla/555498303.html,2026-12-10 19:35,16,799
+Лада,Лада Гранта,2016,330000,1.0,Бензин,1.6,87,МКПП,Передний,Новый Уренгой,https://auto.drom.ru/noviy-urengoy/lada/granta/820047026.html,2026-12-10 19:35,10,330
+Bmw,BMW 5-Series,2019,2800000,168678.0,Дизель,2.0,190,АКПП,Полный (4WD),Липецк,https://auto.drom.ru/lipetsk/bmw/5-series/337905364.html,2026-12-10 19:35,7,2800
+Лада,Лада Нива Легенд,2022,770000,39000.0,Бензин,1.7,83,МКПП,Полный (4WD),Набережные Челны,https://auto.drom.ru/naberezhnye-chelny/lada/niva_legend/917872727.html,2026-12-10 19:35,4,770
+Bmw,BMW X6,2017,3800000,131000.0,Дизель,3.0,258,АКПП,Полный (4WD),Новосибирск,https://auto.drom.ru/novosibirsk/bmw/x6/812931311.html,2026-12-10 19:35,9,3800
+Лада,Лада Приора,2008,245000,150678.0,Бензин,1.6,98,МКПП,Передний,Златоуст,https://auto.drom.ru/zlatoust/lada/priora/105611142.html,2026-12-10 19:35,18,245
+Лада,Лада 2114 Самара,2007,55000,180000.0,Бензин,1.6,81,МКПП,Передний,Нефтеюганск,https://auto.drom.ru/nefteyugansk/lada/2114/262265211.html,2026-12-10 19:35,19,55
+Лада,Лада 21099,2000,80000,170000.0,Бензин,1.5,70,МКПП,Передний,Новороссийск,https://auto.drom.ru/novorossiysk/lada/21099/293588638.html,2026-12-10 19:35,26,80
+Hyundai,Hyundai Solaris,2017,850000,150000.0,Бензин,1.4,100,МКПП,Передний,Рубцовск,https://auto.drom.ru/rubtsovsk/hyundai/solaris/870295934.html,2026-12-10 19:35,9,850
+Daewoo,Daewoo Matiz,2011,350000,38500.0,Бензин,0.8,51,МКПП,Передний,Тюмень,https://auto.drom.ru/tyumen/daewoo/matiz/343419021.html,2026-12-10 19:35,15,350
+Chery,Chery Tiggo 7 Pro Max,2023,1800000,24500.0,Бензин,1.5,147,Вариатор,Передний,Ростов-на-Дону,https://auto.drom.ru/rostov-na-donu/chery/tiggo_7_pro_max/603401096.html,2026-12-10 19:35,3,1800
+Nissan,Nissan March,2003,200000,190000.0,Бензин,1.2,90,АКПП,Передний,Курган,https://auto.drom.ru/kurgan/nissan/march/658541998.html,2026-12-10 19:35,23,200
+Лада,Лада 2106,2002,70000,216000.0,Бензин,1.5,72,МКПП,Задний,Екатеринбург,https://auto.drom.ru/ekaterinburg/lada/2106/432427540.html,2026-12-10 19:35,24,70
+Toyota,Toyota Yaris,2007,675000,172000.0,Бензин,1.5,110,АКПП,Передний,Тюмень,https://auto.drom.ru/tyumen/toyota/yaris/614621515.html,2026-12-10 19:35,19,675
+Лада,Лада 4x4 2121 Нива,2013,357900,181000.0,Бензин,1.7,83,МКПП,Полный (4WD),Белгород,https://auto.drom.ru/belgorod/lada/2121_4x4_niva/847888986.html,2026-12-10 19:35,13,358
+Mitsubishi,Mitsubishi L200,2008,1200000,220000.0,Дизель,2.5,136,МКПП,Полный (4WD),Кинель,https://auto.drom.ru/kinel/mitsubishi/l200/460825148.html,2026-12-10 19:35,18,1200
+Toyota,Toyota Land Cruiser,2016,5500000,211050.0,Дизель,4.5,249,АКПП,Полный (4WD),Кемерово,https://auto.drom.ru/kemerovo/toyota/land_cruiser/382932996.html,2026-12-10 19:35,10,5500
+Hyundai,Hyundai Sonata,2001,274000,437000.0,Бензин,2.0,147,МКПП,Передний,Стерлитамак,https://auto.drom.ru/sterlitamak/hyundai/sonata/609650562.html,2026-12-10 19:35,25,274
+Hyundai,Hyundai Santa Fe,2003,380000,1.0,Бензин,2.7,173,АКПП,Передний,Новосибирск,https://auto.drom.ru/novosibirsk/hyundai/santa_fe/840618409.html,2026-12-10 19:35,23,380
+Mazda,Mazda Capella,2001,129000,288767.0,Бензин,1.8,125,АКПП,Передний,Омск,https://auto.drom.ru/omsk/mazda/capella/934650202.html,2026-12-10 19:35,25,129
+Лада,Лада 2107,1998,176000,72000.0,Бензин,1.6,75,МКПП,Задний,Красноярск,https://auto.drom.ru/krasnoyarsk/lada/2107/714181251.html,2026-12-10 19:35,28,176
+Лада,Лада Ларгус,2019,645000,94000.0,Бензин,1.6,87,МКПП,Передний,Набережные Челны,https://auto.drom.ru/naberezhnye-chelny/lada/largus/608072242.html,2026-12-10 19:35,7,645
+Volkswagen,Volkswagen Touareg,2008,1100000,221000.0,Дизель,3.0,224,АКПП,Полный (4WD),Омск,https://auto.drom.ru/omsk/volkswagen/touareg/939962691.html,2026-12-10 19:35,18,1100
+Volkswagen,Volkswagen Golf,2011,1365000,250500.0,Бензин,2.0,210,Робот,Передний,Уфа,https://auto.drom.ru/ufa/volkswagen/golf/895070627.html,2026-12-10 19:35,15,1365
+Hyundai,Hyundai Starex,2003,535000,362120.0,Дизель,2.5,145,АКПП,Задний,Динская,https://auto.drom.ru/dinskaya/hyundai/starex/190682244.html,2026-12-10 19:35,23,535
+Skoda,Skoda Kodiaq,2021,3033000,153000.0,Бензин,2.0,180,Робот,Полный (4WD),Красноярск,https://auto.drom.ru/krasnoyarsk/skoda/kodiaq/707419498.html,2026-12-10 19:35,5,3033
+Peugeot,Peugeot 4007,2008,750000,250000.0,Бензин,2.4,170,Вариатор,Полный (4WD),Динская,https://auto.drom.ru/dinskaya/peugeot/4007/292556979.html,2026-12-10 19:35,18,750
+Kia,Kia Stinger,2018,2600000,100000.0,Бензин,2.0,247,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/kia/stinger/309611292.html,2026-12-10 19:35,8,2600
+Mercedes-Benz,Mercedes-Benz GL-Class,2013,2700000,160000.0,Бензин,4.7,435,АКПП,Полный (4WD),Рубцовск,https://auto.drom.ru/rubtsovsk/mercedes-benz/gl-class/351551679.html,2026-12-10 19:35,13,2700
+Toyota,Toyota Corona Premio,1997,480000,390000.0,Бензин,1.8,115,АКПП,Передний,Томск,https://auto.drom.ru/tomsk/toyota/corona_premio/510853242.html,2026-12-10 19:35,29,480
+Mercedes-Benz,Mercedes-Benz Vito,2022,4980000,36627.0,Бензин,2.0,211,АКПП,Задний,Яблоновский,https://auto.drom.ru/yablonovskiy/mercedes-benz/vito/667531773.html,2026-12-10 19:35,4,4980
+Лада,Лада 2115 Самара,2005,85000,140000.0,Бензин,1.5,76,МКПП,Передний,Пенза,https://auto.drom.ru/penza/lada/2115/879121862.html,2026-12-10 19:35,21,85
+Mitsubishi,Mitsubishi Lancer,2003,235000,362000.0,Бензин,1.6,98,АКПП,Передний,Новосибирск,https://auto.drom.ru/novosibirsk/mitsubishi/lancer/183405602.html,2026-12-10 19:35,23,235
+Mitsubishi,Mitsubishi Outlander,2015,1750000,80557.0,Бензин,2.0,146,Вариатор,Полный (4WD),Казань,https://auto.drom.ru/kazan/mitsubishi/outlander/474128804.html,2026-12-10 19:35,11,1750
+Volkswagen,Volkswagen Golf,2003,320000,173000.0,Бензин,1.4,75,МКПП,Передний,Серпухов,https://auto.drom.ru/serpuhov/volkswagen/golf/456158093.html,2026-12-10 19:35,23,320
+Renault,Renault Kaptur,2016,1550000,74000.0,Бензин,2.0,143,АКПП,Полный (4WD),Красноярск,https://auto.drom.ru/krasnoyarsk/renault/kaptur/709760200.html,2026-12-10 19:35,10,1550
+Лада,Лада Калина,2008,120000,235000.0,Бензин,1.4,89,МКПП,Передний,Ульяновск,https://auto.drom.ru/ulyanovsk/lada/kalina/656119118.html,2026-12-10 19:35,18,120
+Лада,Лада Веста,2019,949000,96520.0,Бензин,1.6,106,МКПП,Передний,Сочи,https://auto.drom.ru/sochi/lada/vesta/553366321.html,2026-12-10 19:35,7,949
+Лада,Лада 2114 Самара,2006,295000,100000.0,Бензин,1.5,77,МКПП,Передний,Калининград,https://auto.drom.ru/kaliningrad/lada/2114/543040996.html,2026-12-10 19:35,20,295
+Toyota,Toyota Camry,2003,700000,10000.0,Бензин,2.0,150,АКПП,Передний,Черемхово,https://auto.drom.ru/cheremhovo/toyota/camry/933134809.html,2026-12-10 19:35,23,700
+Renault,Renault Duster,2019,850000,228000.0,Бензин,2.0,143,МКПП,Полный (4WD),Тюмень,https://auto.drom.ru/tyumen/renault/duster/139066731.html,2026-12-10 19:35,7,850
+Лада,Лада 2106,2000,135000,80000.0,Бензин,1.5,72,МКПП,Задний,Красноярск,https://auto.drom.ru/krasnoyarsk/lada/2106/621211756.html,2026-12-10 19:35,26,135
+Jaecoo,Jaecoo J6,2026,2500000,1225.0,Бензин,1.5,147,Робот,Передний,Севастополь,https://auto.drom.ru/sevastopol/jaecoo/j6/486685139.html,2026-12-10 19:35,0,2500
+Лада,Лада Нива Тревел,2025,1420000,12500.0,Бензин,1.8,90,МКПП,Полный (4WD),Тюмень,https://auto.drom.ru/tyumen/lada/niva_travel/404846517.html,2026-12-10 19:35,1,1420
+Nissan,Nissan X-Trail,2008,1200000,207000.0,Бензин,2.5,169,Вариатор,Полный (4WD),Омск,https://auto.drom.ru/omsk/nissan/x-trail/573621655.html,2026-12-10 19:35,18,1200
+Toyota,Toyota Carina,2001,550000,299000.0,Бензин,1.8,115,АКПП,Передний,Красноярск,https://auto.drom.ru/krasnoyarsk/toyota/carina/727540158.html,2026-12-10 19:35,25,550
+Nissan,Nissan X-Trail,2012,1100000,271000.0,Бензин,2.0,141,Вариатор,Полный (4WD),Калининград,https://auto.drom.ru/kaliningrad/nissan/x-trail/206862763.html,2026-12-10 19:35,14,1100
+Toyota,Toyota Corolla Axio,2007,700000,380000.0,Бензин,1.5,110,Вариатор,Передний,Иркутск,https://auto.drom.ru/irkutsk/toyota/corolla_axio/605496076.html,2026-12-10 19:35,19,700
+Honda,Honda Fit,2003,360000,10000.0,Бензин,1.5,110,Вариатор,Передний,Барнаул,https://auto.drom.ru/barnaul/honda/fit/888827371.html,2026-12-10 19:35,23,360
+Honda,Honda Stepwgn,2021,2550000,68000.0,Бензин,1.5,150,Вариатор,Передний,Красноярск,https://auto.drom.ru/krasnoyarsk/honda/stepwgn/758298067.html,2026-12-10 19:35,5,2550
+Honda,Honda Torneo,2000,649000,125000.0,Бензин,2.0,180,АКПП,Передний,Омск,https://auto.drom.ru/omsk/honda/torneo/346599443.html,2026-12-10 19:35,26,649
+Kia,Kia Sportage,2015,1249000,266805.0,Бензин,2.0,150,АКПП,Передний,Братск,https://auto.drom.ru/bratsk/kia/sportage/129379215.html,2026-12-10 19:35,11,1249
+Лада,Лада 2110,2005,150000,180000.0,Бензин,1.6,89,МКПП,Передний,Шахты,https://auto.drom.ru/shahty/lada/2110/189052571.html,2026-12-10 19:35,21,150
+Honda,Honda Fit,2003,295000,359000.0,Бензин,1.3,86,Вариатор,Полный (4WD),Омск,https://auto.drom.ru/omsk/honda/fit/151323393.html,2026-12-10 19:35,23,295
+Toyota,Toyota Corolla,2011,1049000,242379.0,Бензин,1.6,124,АКПП,Передний,Братск,https://auto.drom.ru/bratsk/toyota/corolla/757868397.html,2026-12-10 19:35,15,1049
+Kia,Kia K5,2020,2900000,50000.0,Бензин,2.5,194,АКПП,Передний,Боровичи,https://auto.drom.ru/borovichi/kia/k5/716673466.html,2026-12-10 19:35,6,2900
+Kia,Kia Spectra,2008,360000,140000.0,Бензин,1.6,101,МКПП,Передний,Боровичи,https://auto.drom.ru/borovichi/kia/spectra/328659688.html,2026-12-10 19:35,18,360
+Toyota,Toyota Prius,2010,949000,272322.0,Гибрид,1.8,99,Вариатор,Передний,Братск,https://auto.drom.ru/bratsk/toyota/prius/892379006.html,2026-12-10 19:35,16,949
+Лада,Лада 2114 Самара,2011,500000,221000.0,Бензин,1.6,81,МКПП,Передний,Рубцовск,https://auto.drom.ru/rubtsovsk/lada/2114/462532870.html,2026-12-10 19:35,15,500
+Nissan,Nissan Qashqai,2013,1249000,112334.0,Бензин,2.0,141,Вариатор,Передний,Братск,https://auto.drom.ru/bratsk/nissan/qashqai/295248245.html,2026-12-10 19:35,13,1249
+Honda,Honda Freed+,2017,1449000,161869.0,Бензин,1.5,131,Вариатор,Передний,Братск,https://auto.drom.ru/bratsk/honda/freed_plus/764614808.html,2026-12-10 19:35,9,1449
+Лада,Лада Калина,2005,125000,333333.0,Бензин,1.6,81,МКПП,Передний,Войково,https://auto.drom.ru/voykovo/lada/kalina/263494172.html,2026-12-10 19:35,21,125
+Chevrolet,Chevrolet Aveo,2010,365000,148845.0,Бензин,1.2,84,МКПП,Передний,Белорецк,https://auto.drom.ru/beloretsk/chevrolet/aveo/716389870.html,2026-12-10 19:35,16,365
+Li,Li L7,2023,5500000,80000.0,Гибрид,1.5,154,АКПП,Полный (4WD),Челябинск,https://auto.drom.ru/chelyabinsk/li/l7/523867159.html,2026-12-10 19:35,3,5500
+Газ,ГАЗ 3110 Волга,2002,80000,200000.0,Бензин,2.3,130,МКПП,Задний,Новосибирск,https://auto.drom.ru/novosibirsk/gaz/3110_volga/342617918.html,2026-12-10 19:35,24,80
+Nissan,Nissan Teana,2003,450000,78963.0,Бензин,2.3,173,АКПП,Передний,Иркутск,https://auto.drom.ru/irkutsk/nissan/teana/661954692.html,2026-12-10 19:35,23,450
+Toyota,Toyota Camry,2008,1145000,264000.0,Бензин,2.4,167,АКПП,Передний,Юрга,https://auto.drom.ru/yurga/toyota/camry/353702555.html,2026-12-10 19:35,18,1145
+Hyundai,Hyundai Solaris,2014,486000,350000.0,Бензин,1.4,107,МКПП,Передний,Шушенское,https://auto.drom.ru/shushenskoe/hyundai/solaris/839706555.html,2026-12-10 19:35,12,486
+Mitsubishi,Mitsubishi Lancer,2007,550000,310000.0,Бензин,1.5,109,АКПП,Передний,Новосибирск,https://auto.drom.ru/novosibirsk/mitsubishi/lancer/220547270.html,2026-12-10 19:35,19,550
+Лада,Лада Приора,2010,255000,200581.0,Бензин,1.6,98,МКПП,Передний,Москва,https://auto.drom.ru/moscow/lada/priora/815516076.html,2026-12-10 19:35,16,255
+Hyundai,Hyundai Solaris,2012,850000,105.0,Бензин,1.6,123,МКПП,Передний,Челябинск,https://auto.drom.ru/chelyabinsk/hyundai/solaris/343943350.html,2026-12-10 19:35,14,850
+Toyota,Toyota Corolla,1995,239999,170000.0,Бензин,1.3,73,АКПП,Передний,Иркутск,https://auto.drom.ru/irkutsk/toyota/corolla/208725597.html,2026-12-10 19:35,31,240
+Toyota,Toyota Camry,2003,775000,245000.0,Бензин,2.4,159,АКПП,Передний,Юрга,https://auto.drom.ru/yurga/toyota/camry/459712025.html,2026-12-10 19:35,23,775
+Ford,Ford Focus,2006,250000,,Бензин,1.6,100,МКПП,Передний,Великий Устюг,https://auto.drom.ru/velikiy-ustyug/ford/focus/211536319.html,2026-12-10 19:35,20,250
+Nissan,Nissan Laurel,2002,420000,390000.0,Бензин,2.5,200,АКПП,Задний,Комсомольск-на-Амуре,https://auto.drom.ru/komsomolsk/nissan/laurel/497975457.html,2026-12-10 19:35,24,420
+Лада,Лада 2115 Самара,2005,170000,330000.0,Бензин,1.5,76,МКПП,Передний,Октябрьское,https://auto.drom.ru/oktyabrskoe-krym/lada/2115/167575911.html,2026-12-10 19:35,21,170
+Mercedes-Benz,Mercedes-Benz E-Class,2010,1790000,131000.0,Бензин,1.8,204,АКПП,Задний,Улан-Удэ,https://auto.drom.ru/ulan-ude/mercedes-benz/e-class/161427244.html,2026-12-10 19:35,16,1790
+Nissan,Nissan Note,2017,1390000,55000.0,Гибрид,1.2,79,АКПП,Передний,Красноярск,https://auto.drom.ru/krasnoyarsk/nissan/note/235369457.html,2026-12-10 19:35,9,1390
+Chery,Chery Tiggo 4,2022,1150000,95000.0,Бензин,1.5,113,Вариатор,Передний,Петрозаводск,https://auto.drom.ru/petrozavodsk/chery/tiggo_4/401811678.html,2026-12-10 19:35,4,1150
+Лада,Лада Гранта,2022,690000,64000.0,Бензин,1.6,90,МКПП,Передний,Ижевск,https://auto.drom.ru/izhevsk/lada/granta/653795825.html,2026-12-10 19:35,4,690
+Toyota,Toyota Camry,2011,1380000,234743.0,Бензин,2.4,167,АКПП,Передний,Зима,https://auto.drom.ru/zima/toyota/camry/787391983.html,2026-12-10 19:35,15,1380
+Honda,Honda Stepwgn,2016,1950000,105207.0,Бензин,1.5,150,Вариатор,Передний,Краснодар,https://auto.drom.ru/krasnodar/honda/stepwgn/296124273.html,2026-12-10 19:35,10,1950
+Toyota,Toyota Camry,2007,760000,272000.0,Бензин,3.5,277,АКПП,Передний,Екатеринбург,https://auto.drom.ru/ekaterinburg/toyota/camry/319729378.html,2026-12-10 19:35,19,760
+Chevrolet,Chevrolet Niva,2011,375000,199800.0,Бензин,1.7,80,МКПП,Полный (4WD),Саракташ,https://auto.drom.ru/saraktash/chevrolet/niva/890993784.html,2026-12-10 19:35,15,375
+Kia,Kia Rio X (X-Line),2018,1520000,45937.0,Бензин,1.4,100,АКПП,Передний,Кемерово,https://auto.drom.ru/kemerovo/kia/rio_x-line/279869134.html,2026-12-10 19:35,8,1520
+Nissan,Nissan Patrol,2000,570000,447000.0,Дизель,3.0,158,АКПП,Полный (4WD),Саратов,https://auto.drom.ru/saratov/nissan/patrol/911027629.html,2026-12-10 19:35,26,570
+Kia,Kia Rio,2010,540000,263000.0,Бензин,1.6,110,АКПП,Передний,Уфа,https://auto.drom.ru/ufa/kia/rio/371809334.html,2026-12-10 19:35,16,540
+Лада,Лада 2114 Самара,2009,185000,,Бензин,1.6,81,МКПП,Передний,Симферополь,https://auto.drom.ru/simferopol/lada/2114/134510860.html,2026-12-10 19:35,17,185
+Haval,Haval Dargo,2026,3650000,900.0,Бензин,2.0,200,Робот,Полный (4WD),Калининская,https://auto.drom.ru/kalininskaya/haval/dargo/178774340.html,2026-12-10 19:35,0,3650
+Лада,Лада 4x4 2121 Нива,2020,575000,72524.0,Бензин,1.7,83,МКПП,Полный (4WD),Белорецк,https://auto.drom.ru/beloretsk/lada/2121_4x4_niva/380680572.html,2026-12-10 19:35,6,575
+Honda,Honda Stepwgn,2016,1770000,112000.0,Бензин,1.5,150,Вариатор,Передний,Чита,https://auto.drom.ru/chita/honda/stepwgn/464569936.html,2026-12-10 19:35,10,1770
+Лада,Лада Гранта,2013,255000,109939.0,Бензин,1.6,87,МКПП,Передний,Белорецк,https://auto.drom.ru/beloretsk/lada/granta/352460124.html,2026-12-10 19:35,13,255
+Лада,Лада Гранта,2019,475000,148735.0,Бензин,1.6,87,МКПП,Передний,Белорецк,https://auto.drom.ru/beloretsk/lada/granta/820351367.html,2026-12-10 19:35,7,475
+Hyundai,Hyundai ix35,2013,1450000,135000.0,Бензин,2.0,150,АКПП,Полный (4WD),Новороссийск,https://auto.drom.ru/novorossiysk/hyundai/ix35/590345461.html,2026-12-10 19:35,13,1450
+Лада,Лада Гранта,2018,560000,86691.0,Бензин,1.6,87,МКПП,Передний,Белорецк,https://auto.drom.ru/beloretsk/lada/granta/358437175.html,2026-12-10 19:35,8,560
+Nissan,Nissan Cube,1998,150000,236845.0,Бензин,1.3,82,АКПП,Передний,Благовещенск,https://auto.drom.ru/blagoveshchensk/nissan/cube/146586212.html,2026-12-10 19:35,28,150
+Honda,Honda Stream,2010,1350000,133000.0,Бензин,1.8,140,АКПП,Передний,Барнаул,https://auto.drom.ru/barnaul/honda/stream/290919902.html,2026-12-10 19:35,16,1350
+Mini,MINI Hatch,2017,1700000,166320.0,Бензин,2.0,192,АКПП,Передний,Сочи,https://auto.drom.ru/sochi/mini/hatch/401042053.html,2026-12-10 19:35,9,1700
+Lifan,Lifan Smily,2013,115000,200000.0,Бензин,1.3,89,МКПП,Передний,Курган,https://auto.drom.ru/kurgan/lifan/smily/640531600.html,2026-12-10 19:35,13,115
+Hyundai,Hyundai Santa Fe,2018,2495000,127000.0,Дизель,2.0,186,АКПП,Полный (4WD),Тюмень,https://auto.drom.ru/tyumen/hyundai/santa_fe/706854036.html,2026-12-10 19:35,8,2495
+Kia,Kia Picanto,2012,620000,207456.0,Бензин,1.2,85,АКПП,Передний,Белорецк,https://auto.drom.ru/beloretsk/kia/picanto/371062662.html,2026-12-10 19:35,14,620
+Renault,Renault Megane,2006,320000,255000.0,Бензин,1.6,113,МКПП,Передний,Брянск,https://auto.drom.ru/bryansk/renault/megane/447551739.html,2026-12-10 19:35,20,320
+Chevrolet,Chevrolet Aveo,2009,539000,180500.0,Бензин,1.4,101,АКПП,Передний,Омск,https://auto.drom.ru/omsk/chevrolet/aveo/580965248.html,2026-12-10 19:35,17,539
+Mercedes-Benz,Mercedes-Benz S-Class,2007,1200000,199000.0,Бензин,5.5,388,АКПП,Полный (4WD),Уфа,https://auto.drom.ru/ufa/mercedes-benz/s-class/843921225.html,2026-12-10 19:35,19,1200
+Audi,Audi Q7,2010,2500000,331000.0,Дизель,5.9,500,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/audi/q7/652134466.html,2026-12-13 21:21:05,16,2500
+Porsche,Porsche Cayenne,2010,2990000,54000.0,Бензин,4.8,500,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/porsche/cayenne/809283633.html,2026-12-13 21:21:05,16,2990
+Ford,Ford Focus,2007,160000,199000.0,Бензин,1.6,100,МКПП,Передний,Москва,https://auto.drom.ru/moscow/ford/focus/750263710.html,2026-12-13 21:21:05,19,160
+Bmw,BMW 3-Series,2018,1750000,134000.0,Бензин,1.5,136,АКПП,Задний,Москва,https://auto.drom.ru/moscow/bmw/3-series/254196034.html,2026-12-13 21:21:05,8,1750
+Mazda,Mazda CX-7,2011,999000,220848.0,Бензин,2.3,238,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mazda/cx-7/723569564.html,2026-12-13 21:21:05,15,999
+Kia,Kia Optima,2017,1649000,138624.0,Бензин,2.4,188,АКПП,Передний,Москва,https://auto.drom.ru/moscow/kia/optima/365163690.html,2026-12-13 21:21:05,9,1649
+Infiniti,Infiniti QX70,2015,1799000,170410.0,Дизель,3.0,238,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/infiniti/qx70/526770790.html,2026-12-13 21:21:05,11,1799
+Geely,Geely Coolray,2022,1599000,67100.0,Бензин,1.5,150,Робот,Передний,Москва,https://auto.drom.ru/moscow/geely/sx11/340109061.html,2026-12-13 21:21:05,4,1599
+Haval,Haval H9,2021,2099000,91157.0,Дизель,2.0,190,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/haval/h9/287045126.html,2026-12-13 21:21:05,5,2099
+Lexus,Lexus ES300h,2021,5000000,40300.0,Гибрид,2.5,178,Вариатор,Передний,Москва,https://auto.drom.ru/moscow/lexus/es300h/392004214.html,2026-12-13 21:21:05,5,5000
+Ford,Ford Kuga,2019,1750000,101000.0,Бензин,1.5,150,АКПП,Передний,Москва,https://auto.drom.ru/moscow/ford/kuga/699153164.html,2026-12-13 21:21:05,7,1750
+Bmw,BMW M3,2023,12500000,20526.0,Бензин,3.0,510,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/m3/754052628.html,2026-12-13 21:21:05,3,12500
+Bmw,BMW XM,2023,15499000,35000.0,Гибрид,4.4,585,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/xm/794121310.html,2026-12-13 21:21:05,3,15499
+Mazda,Mazda Mazda6,2013,1180000,158000.0,Бензин,2.5,192,АКПП,Передний,Москва,https://auto.drom.ru/moscow/mazda/mazda6/916580761.html,2026-12-13 21:21:05,13,1180
+Audi,Audi Q3,2026,4050000,0.0,Бензин,1.5,160,Робот,Передний,Москва,https://auto.drom.ru/moscow/audi/q3/812431111.html,2026-12-13 21:21:05,0,4050
+Lexus,Lexus RX300,2026,7500000,0.0,Бензин,2.0,248,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/lexus/rx300/572163579.html,2026-12-13 21:21:05,0,7500
+Mazda,Mazda CX-5,2026,4750000,0.0,Бензин,2.0,150,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mazda/cx-5/826192902.html,2026-12-13 21:21:05,0,4750
+Gac,GAC Trumpchi S7,2026,5000000,1.0,Гибрид,1.5,160,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/gac/trumpchi_s7/622156412.html,2026-12-13 21:21:05,0,5000
+Toyota,Toyota Highlander,2026,5450000,0.0,Бензин,2.0,248,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/highlander/120036991.html,2026-12-13 21:21:05,0,5450
+Kia,Kia Carnival,2020,3200000,143863.0,Дизель,2.2,202,АКПП,Передний,Москва,https://auto.drom.ru/moscow/kia/carnival/568736742.html,2026-12-13 21:21:05,6,3200
+Volkswagen,Volkswagen Polo,2015,430000,315000.0,Бензин,1.6,85,МКПП,Передний,Москва,https://auto.drom.ru/moscow/volkswagen/polo/825430714.html,2026-12-13 21:21:05,11,430
+Chevrolet,Chevrolet Epica,2009,549000,176411.0,Бензин,2.0,143,АКПП,Передний,Москва,https://auto.drom.ru/moscow/chevrolet/epica/712504862.html,2026-12-13 21:21:05,17,549
+Hyundai,Hyundai Grand Santa Fe,2016,2199000,176215.0,Дизель,2.2,200,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/hyundai/grand_santa_fe/930491391.html,2026-12-13 21:21:05,10,2199
+Land,Land Rover Range Rover,2012,3149000,193629.0,Дизель,4.4,339,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/land_rover/range_rover/466131616.html,2026-12-13 21:21:05,14,3149
+Bmw,BMW 5-Series,2014,1749000,160000.0,Дизель,2.0,184,АКПП,Задний,Москва,https://auto.drom.ru/moscow/bmw/5-series/255214654.html,2026-12-13 21:21:05,12,1749
+Dodge,Dodge Caravan,2002,499000,202110.0,Бензин,2.4,150,АКПП,Передний,Москва,https://auto.drom.ru/moscow/dodge/caravan/203359227.html,2026-12-13 21:21:05,24,499
+Mercedes-Benz,Mercedes-Benz E-Class,2012,1590000,177000.0,Бензин,1.8,184,АКПП,Задний,Москва,https://auto.drom.ru/moscow/mercedes-benz/e-class/928479037.html,2026-12-13 21:21:05,14,1590
+Baw,BAW BJ 212,2026,3900000,8250.0,Дизель,2.0,217,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/baw/bj212/819503843.html,2026-12-13 21:21:05,0,3900
+Changan,Changan Qiyuan Nevo Q05,2026,1959400,0.0,Электро,,163,АКПП,Передний,Москва,https://auto.drom.ru/moscow/changan/qiyuan_q05/662154606.html,2026-12-13 21:21:05,0,1959
+Changan,Changan Qiyuan Nevo Q05,2026,1959400,0.0,Электро,,163,АКПП,Передний,Москва,https://auto.drom.ru/moscow/changan/qiyuan_q05/556961577.html,2026-12-13 21:21:05,0,1959
+Volkswagen,Volkswagen Passat,2017,1800000,184000.0,Дизель,2.0,150,Робот,Передний,Москва,https://auto.drom.ru/moscow/volkswagen/passat/829637548.html,2026-12-13 21:21:05,9,1800
+Mercedes-Benz,Mercedes-Benz GLS-Class,2024,13828000,15557.0,Бензин,3.0,380,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/gls-class/292283561.html,2026-12-13 21:21:05,2,13828
+Lexus,Lexus RX300,2021,5290000,54000.0,Бензин,2.0,238,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/lexus/rx300/614015524.html,2026-12-13 21:21:05,5,5290
+Bmw,BMW 3-Series,2008,680000,305600.0,Бензин,2.0,156,АКПП,Задний,Москва,https://auto.drom.ru/moscow/bmw/3-series/206670539.html,2026-12-13 21:21:05,18,680
+Bmw,BMW 3-Series,2021,3999999,38500.0,Гибрид,2.0,258,АКПП,Задний,Москва,https://auto.drom.ru/moscow/bmw/3-series/565079403.html,2026-12-13 21:21:05,5,4000
+Skoda,Skoda Yeti,2014,849000,182721.0,Бензин,1.8,152,Робот,Полный (4WD),Москва,https://auto.drom.ru/moscow/skoda/yeti/550293332.html,2026-12-13 21:21:05,12,849
+Mercedes-Benz,Mercedes-Benz E-Class,2013,1649000,132630.0,Бензин,2.0,184,АКПП,Задний,Москва,https://auto.drom.ru/moscow/mercedes-benz/e-class/550793996.html,2026-12-13 21:21:05,13,1649
+Volkswagen,Volkswagen Tiguan,2013,1249000,165743.0,Дизель,2.0,140,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/volkswagen/tiguan/484917343.html,2026-12-13 21:21:05,13,1249
+Ford,Ford Explorer,2018,2499000,129134.0,Бензин,3.5,249,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/ford/explorer/517096264.html,2026-12-13 21:21:05,8,2499
+Toyota,Toyota Camry,2019,2699000,76129.0,Бензин,2.5,181,АКПП,Передний,Москва,https://auto.drom.ru/moscow/toyota/camry/476137170.html,2026-12-13 21:21:05,7,2699
+Toyota,Toyota RAV4,2016,2350000,127000.0,Бензин,2.0,146,Вариатор,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/rav4/620284720.html,2026-12-13 21:21:05,10,2350
+Mercedes-Benz,Mercedes-Benz GLK-Class,2013,1850000,186000.0,Дизель,2.1,170,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/glk-class/186048691.html,2026-12-13 21:21:05,13,1850
+Hyundai,Hyundai Solaris,2017,1250000,102230.0,Бензин,1.6,123,АКПП,Передний,Москва,https://auto.drom.ru/moscow/hyundai/solaris/555091286.html,2026-12-13 21:21:05,9,1250
+Лада,Лада Приора,2008,150000,200000.0,Бензин,1.6,98,МКПП,Передний,Москва,https://auto.drom.ru/moscow/lada/priora/299815458.html,2026-12-13 21:21:05,18,150
+Mercedes-Benz,Mercedes-Benz E-Class,2017,3250000,291000.0,Бензин,3.0,333,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/e-class/827674108.html,2026-12-15 09:40:24,9,3250
+Mitsubishi,Mitsubishi Galant,2003,180000,298000.0,Бензин,2.4,144,АКПП,Передний,Москва,https://auto.drom.ru/moscow/mitsubishi/galant/702003807.html,2026-12-15 09:40:24,23,180
+Лада,Лада Приора,2012,230000,190000.0,Бензин,1.6,87,МКПП,Передний,Москва,https://auto.drom.ru/moscow/lada/priora/600023708.html,2026-12-15 09:40:24,14,230
+Tesla,Tesla Model 3,2024,5100000,17700.0,Электро,,450,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/tesla/model_3/391565244.html,2026-12-15 09:40:24,2,5100
+Mercedes-Benz,Mercedes-Benz V-Class,2023,18200000,35000.0,Дизель,2.0,237,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/v-class/936540439.html,2026-12-15 09:40:24,3,18200
+Volkswagen,Volkswagen Golf Plus,2012,540000,154000.0,Бензин,1.2,105,Робот,Передний,Москва,https://auto.drom.ru/moscow/volkswagen/golf_plus/808489206.html,2026-12-15 09:40:24,14,540
+Land,Land Rover Range Rover,2021,6000000,85000.0,Бензин,3.0,400,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/land_rover/range_rover/171544097.html,2026-12-15 09:40:24,5,6000
+Hyundai,Hyundai Tucson,2017,1799000,96000.0,Дизель,2.0,185,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/hyundai/tucson/367766189.html,2026-12-15 09:40:24,9,1799
+Mercedes-Benz,Mercedes-Benz V-Class,2017,5000000,105700.0,Дизель,2.1,190,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/v-class/905255963.html,2026-12-15 12:39:39,9,5000
+Toyota,Toyota Land Cruiser,2013,3950000,190000.0,Бензин,4.6,309,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/land_cruiser/858577177.html,2026-12-18 11:05:32,13,3950
+Jetour,Jetour T2,2024,3100000,50000.0,Бензин,2.0,245,Робот,Полный (4WD),Москва,https://auto.drom.ru/moscow/jetour/t2/796344719.html,2026-12-18 11:05:32,2,3100
+Toyota,Toyota Camry,2018,2200000,160000.0,Гибрид,2.5,178,Вариатор,Передний,Москва,https://auto.drom.ru/moscow/toyota/camry/457387809.html,2026-12-18 11:05:32,8,2200
+Toyota,Toyota RAV4,2024,4100000,31995.0,Бензин,2.0,171,Вариатор,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/rav4/488226305.html,2026-12-18 11:05:32,2,4100
+Volkswagen,Volkswagen Polo,2018,1099000,137000.0,Бензин,1.6,110,МКПП,Передний,Москва,https://auto.drom.ru/moscow/volkswagen/polo/601143144.html,2026-12-18 11:05:32,8,1099
+Sollers,Sollers ST6,2024,2500000,44000.0,Дизель,2.0,136,МКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/sollers/st6/664760028.html,2026-12-18 11:05:32,2,2500
+Audi,Audi Q3,2021,3050000,75000.0,Бензин,2.0,228,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/audi/q3/800898010.html,2026-12-18 11:05:32,5,3050
+Zeekr,Zeekr 8X,2026,11990000,0.0,Гибрид,2.0,279,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/zeekr/8x/302855069.html,2026-12-18 11:05:32,0,11990
+Zeekr,Zeekr 9X,2026,12800000,0.0,Гибрид,2.0,279,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/zeekr/9x/191516510.html,2026-12-18 11:05:32,0,12800
+Zeekr,Zeekr 9X,2026,12900000,0.0,Гибрид,2.0,279,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/zeekr/9x/734300351.html,2026-12-18 11:05:32,0,12900
+Geely,Geely Monjaro,2026,4250000,0.0,Бензин,2.0,272,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/geely/monjaro/922710196.html,2026-12-18 11:05:32,0,4250
+Toyota,Toyota Highlander,2026,5440000,0.0,Бензин,2.0,248,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/highlander/607355980.html,2026-12-18 11:05:32,0,5440
+Toyota,Toyota RAV4,2026,4270000,0.0,Бензин,2.0,171,Вариатор,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/rav4/781754841.html,2026-12-18 11:05:32,0,4270
+Toyota,Toyota Tacoma,2025,10370000,,Гибрид,2.4,278,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/tacoma/718366848.html,2026-12-18 11:05:32,1,10370
+Toyota,Toyota 4Runner,2026,12990000,0.0,Гибрид,2.4,278,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/4runner/624100536.html,2026-12-18 11:05:32,0,12990
+Porsche,Porsche Cayenne,2025,15350000,,Гибрид,3.0,470,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/porsche/cayenne/450425684.html,2026-12-18 11:05:32,1,15350
+Mercedes-Benz,Mercedes-Benz GLS-Class,2026,28990000,0.0,Гибрид,4.0,557,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/gls-class/705356634.html,2026-12-18 11:05:32,0,28990
+Land,Land Rover Range Rover Sport,2023,11690000,34109.0,Бензин,3.0,400,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/land_rover/range_rover_sport/417192203.html,2026-12-18 11:05:32,3,11690
+Infiniti,Infiniti QX80,2025,14870000,,Бензин,3.5,450,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/infiniti/qx80/837450582.html,2026-12-18 11:05:32,1,14870
+Bmw,BMW X7,2022,11270000,46300.0,Гибрид,3.0,381,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x7/547079131.html,2026-12-18 11:05:32,4,11270
+Toyota,Toyota Sequoia,2026,15990000,0.0,Гибрид,3.4,437,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/sequoia/828667478.html,2026-12-18 11:05:32,0,15990
+Bmw,BMW X7,2022,11270000,19465.0,Гибрид,3.0,381,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x7/775320756.html,2026-12-18 11:05:32,4,11270
+Toyota,Toyota Land Cruiser Prado,2022,6900000,81000.0,Бензин,2.7,163,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/land_cruiser_prado/512761766.html,2026-12-18 11:05:32,4,6900
+Bmw,BMW X6,2023,12500000,19900.0,Бензин,4.4,530,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x6/762859883.html,2026-12-18 11:05:32,3,12500
+Mercedes-Benz,Mercedes-Benz G-Class,2011,4540000,146500.0,Бензин,5.4,507,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/mercedes-benz/g-class/232425000.html,2026-12-18 11:05:32,15,4540
+Audi,Audi A4,2018,2150000,205000.0,Бензин,1.4,150,Робот,Передний,Москва,https://auto.drom.ru/moscow/audi/a4/606603680.html,2026-12-18 11:05:32,8,2150
+Kia,Kia Ceed,2021,1900000,64530.0,Бензин,1.5,160,Робот,Передний,Москва,https://auto.drom.ru/moscow/kia/cee~d/912628794.html,2026-12-18 11:05:32,5,1900
+Renault,Renault Megane,2021,2620000,47600.0,Дизель,1.5,115,Робот,Передний,Москва,https://auto.drom.ru/moscow/renault/megane/401752002.html,2026-12-18 11:05:32,5,2620
+Subaru,Subaru Outback,2023,4900000,62450.0,Бензин,2.5,182,Вариатор,Полный (4WD),Москва,https://auto.drom.ru/moscow/subaru/outback/551134841.html,2026-12-18 11:05:32,3,4900
+Kia,Kia Rio X (X-Line),2020,825000,236000.0,Бензин,1.4,100,АКПП,Передний,Москва,https://auto.drom.ru/moscow/kia/rio_x-line/865032418.html,2026-12-18 12:05:24,6,825
+Bmw,BMW X6,2025,17990000,6000.0,Бензин,4.4,530,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x6/629858170.html,2026-12-20 13:14:35,1,17990
+Bmw,BMW 3-Series Gran Turismo,2019,2290000,285000.0,Дизель,2.0,190,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/3-series_gran_turismo/679402649.html,2026-12-20 13:14:35,7,2290
+Лада,Лада Нива Легенд,2025,930000,8000.0,Бензин,1.7,83,МКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/lada/niva_legend/226707969.html,2026-12-20 13:14:35,1,930
+Nissan,Nissan NV100 Clipper,2021,999999,133000.0,Бензин,0.7,64,АКПП,Задний,Москва,https://auto.drom.ru/moscow/nissan/nv100_clipper/899365354.html,2026-12-20 13:14:35,5,1000
+Li,Li L9,2025,8900000,,Гибрид,1.5,154,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/li/l9/167498176.html,2026-12-20 13:14:35,1,8900
+Dodge,Dodge Grand Caravan,2002,250000,232000.0,Бензин,3.3,180,АКПП,Передний,Москва,https://auto.drom.ru/moscow/dodge/grand_caravan/187948045.html,2026-12-20 13:14:35,24,250
+Volkswagen,Volkswagen Bora,2001,460000,330000.0,Бензин,2.0,115,АКПП,Передний,Москва,https://auto.drom.ru/moscow/volkswagen/bora/761838259.html,2026-12-20 13:14:35,25,460
+Hyundai,Hyundai Getz,2010,269000,240000.0,Бензин,1.1,67,МКПП,Передний,Москва,https://auto.drom.ru/moscow/hyundai/getz/326359499.html,2026-12-20 13:14:35,16,269
+Ford,Ford Focus,2008,520000,290000.0,Бензин,2.0,145,АКПП,Передний,Москва,https://auto.drom.ru/moscow/ford/focus/191538793.html,2026-12-20 13:14:35,18,520
+Лада,Лада Ларгус,2025,900000,79000.0,Бензин,1.6,90,МКПП,Передний,Москва,https://auto.drom.ru/moscow/lada/largus/717281337.html,2026-12-20 13:14:35,1,900
+Toyota,Toyota Vitz,2012,660000,88178.0,Бензин,1.0,69,Вариатор,Передний,Москва,https://auto.drom.ru/moscow/toyota/vitz/125995045.html,2026-12-20 13:14:35,14,660
+Toyota,Toyota Crown,2018,2800000,172000.0,Гибрид,2.5,184,Вариатор,Задний,Москва,https://auto.drom.ru/moscow/toyota/crown/907061063.html,2026-12-20 13:14:35,8,2800
+Audi,Audi Q5,2013,2200000,172000.0,Бензин,2.0,225,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/audi/q5/359474339.html,2026-12-20 13:14:35,13,2200
+Audi,Audi A6,2007,890000,490000.0,Бензин,3.1,249,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/audi/a6/919502550.html,2026-12-20 13:14:35,19,890
+Bmw,BMW X3,2025,8495000,11000.0,Гибрид,2.0,197,АКПП,Полный (4WD),Москва,https://auto.drom.ru/moscow/bmw/x3/539173132.html,2026-12-20 13:14:35,1,8495
+Toyota,Toyota RAV4,2026,4180000,0.0,Бензин,2.0,171,Вариатор,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/rav4/352663414.html,2026-12-20 13:14:35,0,4180
+Toyota,Toyota RAV4,2016,2190000,111000.0,Бензин,2.0,146,Вариатор,Полный (4WD),Москва,https://auto.drom.ru/moscow/toyota/rav4/751661084.html,2026-12-20 13:14:35,10,2190
+Kia,Kia Rio X (X-Line),2017,1320000,183000.0,Бензин,1.6,123,АКПП,Передний,Москва,https://auto.drom.ru/moscow/kia/rio_x-line/257127945.html,2026-12-20 13:14:35,9,1320
