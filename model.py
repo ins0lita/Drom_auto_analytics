@@ -2,9 +2,10 @@ import numpy as np
 import pandas as pd
 from sklearn.compose import ColumnTransformer
 from sklearn.ensemble import HistGradientBoostingRegressor
-from sklearn.metrics import mean_absolute_error, r2_score
+from sklearn.metrics import r2_score, mean_absolute_error, mean_absolute_percentage_error
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import OrdinalEncoder
+
 
 FEATURES = ["Марка", "Модель", "Год_выпуска", "Пробег_км", "Объем_л", "Мощность_лс", "Двигатель", "КПП", "Привод"]
 CAT_COLS = ["Марка", "Модель", "Двигатель", "КПП", "Привод"]
@@ -65,10 +66,12 @@ def train_price_model(df: pd.DataFrame) -> dict:
     X_test_enc = preprocessor.transform(X_test)
 
     model.fit(X_train_enc, np.log1p(y_train))
-    y_pred_test = np.expm1(model.predict(X_test_enc))
+    y_pred_log = model.predict(X_test_enc)
+    y_pred_test = np.expm1(y_pred_log)
 
     mae = mean_absolute_error(y_test, y_pred_test)
-    r2 = r2_score(y_test, y_pred_test)
+    r2 = r2_score(np.log1p(y_test), y_pred_log)
+
 
     # Дообучаем финальную модель на 100% доступных данных для максимальной точности в работе
     X_full_enc = preprocessor.fit_transform(X)
