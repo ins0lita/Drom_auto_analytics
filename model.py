@@ -45,7 +45,7 @@ def train_price_model(df: pd.DataFrame) -> dict:
 
     preprocessor = ColumnTransformer(
         transformers=[
-            ("cat", OrdinalEncoder(handle_unknown="use_encoded_value", unknown_value=-1), CAT_COLS)
+            ("cat", OrdinalEncoder(handle_unknown="use_encoded_value", unknown_value=-1, max_categories=250), CAT_COLS)
         ],
         remainder="passthrough"
     )
@@ -60,6 +60,7 @@ def train_price_model(df: pd.DataFrame) -> dict:
         random_state=42
     )
 
+    
     X_train_enc = preprocessor.fit_transform(X_train)
     X_test_enc = preprocessor.transform(X_test)
 
